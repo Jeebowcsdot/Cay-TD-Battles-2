@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://dgmioxwlehyyd"]
+
+[ext_resource type="Script" uid="uid://ckyxbm64uwb72" path="res://main_menu_ui.gd" id="1_rayio"]
+
+[node name="MainMenuUI" type="Control" unique_id=773692842]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rayio")
+
+[node name="Label" type="Label" parent="." unique_id=169639833]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_font_sizes/font_size = 64
+text = "Cay TD Battles 2"
+
+[node name="Button" type="Button" parent="." unique_id=1942149442]
+layout_mode = 0
+offset_left = 312.0
+offset_top = 225.0
+offset_right = 825.0
+offset_bottom = 435.0
+theme_override_font_sizes/font_size = 50
+text = "Play"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
