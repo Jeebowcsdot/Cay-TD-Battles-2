@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://bptwwspgeyis2"]
+
+[ext_resource type="Script" uid="uid://d0ya0xi8gy1f5" path="res://scripts/bloon.gd" id="1_emhme"]
+[ext_resource type="Texture2D" uid="uid://c1d7kepf5k5vv" path="res://icon.svg" id="2_cmarq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_emhme"]
+size = Vector2(120, 120)
+
+[node name="PathFollow2D" type="PathFollow2D" unique_id=646082030 groups=["Bloons"]]
+script = ExtResource("1_emhme")
+
+[node name="Bloon" type="Area2D" parent="." unique_id=415491039]
+
+[node name="Sprite2D" type="Sprite2D" parent="Bloon" unique_id=1846611162]
+modulate = Color(0, 0.7019608, 0.654902, 1)
+texture = ExtResource("2_cmarq")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bloon" unique_id=1411194160]
+shape = SubResource("RectangleShape2D_emhme")
+
+[connection signal="area_entered" from="Bloon" to="Bloon" method="_on_area_entered"]
+[connection signal="body_entered" from="Bloon" to="Bloon" method="_on_body_entered"]
+[connection signal="body_entered" from="Bloon" to="." method="_on_bloon_body_entered"]

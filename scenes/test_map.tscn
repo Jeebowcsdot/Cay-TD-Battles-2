@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://c5sg7nfobxv6g"]
+
+[ext_resource type="Texture2D" uid="uid://jtc48l7v3bc5" path="res://Glade.png" id="1_6ulkd"]
+[ext_resource type="PackedScene" uid="uid://bptwwspgeyis2" path="res://scenes/bloon.tscn" id="2_fn2sa"]
+
+[sub_resource type="Curve2D" id="Curve2D_fn2sa"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 1788, 307, 0, 0, 0, 0, 1667, 265, 0, 0, 0, 0, 1525, 630, 0, 0, 0, 0, 1282, 685, 0, 0, 0, 0, 1094, 623, 0, 0, 0, 0, 871, 415, 0, 0, 0, 0, 704, 348, 0, 0, 0, 0, 535, 371, 0, 0, 0, 0, 416, 463, 0, 0, 0, 0, 386, 657, 0, 0, 0, 0, 432, 783, 0, 0, 0, 0, 540, 902, 0, 0, 0, 0, 666, 1013, 0, 0, 0, 0, 796, 1096, 0, 0, 0, 0, 963, 1180, 0, 0, 0, 0, 1087, 1252, 0, 0, 0, 0, 1195, 1325, 0, 0, 0, 0, 1311, 1443, 0, 0, 0, 0, 1360, 1628, 0, 0, 0, 0, 1323, 1783, 0, 0, 0, 0, 1241, 1896, 0, 0, 0, 0, 1114, 1960, 0, 0, 0, 0, 911, 1978, 0, 0, 0, 0, 749, 1949, 0, 0, 0, 0, 571, 1867, 0, 0, 0, 0, 362, 1734, 0, 0, 0, 0, 163, 1609, 0, 0, 0, 0, 13, 1617, 0, 0, 0, 0, -100, 1662)
+}
+point_count = 29
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3jck7"]
+size = Vector2(7.125, 159)
+
+[node name="TestMap" type="Node2D" unique_id=1796660402]
+
+[node name="Glade" type="Sprite2D" parent="." unique_id=1193474105]
+position = Vector2(839.5, 1081.9225)
+scale = Vector2(4.5, 4.5)
+texture = ExtResource("1_6ulkd")
+
+[node name="Path2D" type="Path2D" parent="." unique_id=880839792]
+curve = SubResource("Curve2D_fn2sa")
+
+[node name="TestBloon" parent="Path2D" unique_id=646082030 instance=ExtResource("2_fn2sa")]
+position = Vector2(1788, 307)
+rotation = -2.807497
+
+[node name="TestBloon2" parent="Path2D" unique_id=619849071 instance=ExtResource("2_fn2sa")]
+position = Vector2(1788, 307)
+rotation = -2.807497
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1822041817]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2143350928]
+position = Vector2(-2, 1602.5)
+shape = SubResource("RectangleShape2D_3jck7")
+
+[connection signal="body_entered" from="Area2D" to="Path2D/TestBloon" method="_on_exit_bloon_entered"]

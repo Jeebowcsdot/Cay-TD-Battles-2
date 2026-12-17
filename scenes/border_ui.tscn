@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://bsleg76i011y"]
+
+[ext_resource type="PackedScene" uid="uid://k6b8eus7r10a" path="res://scenes/hp_bar.tscn" id="1_iklly"]
+
+[node name="BorderUI" type="CanvasLayer" unique_id=534650358]
+
+[node name="CenterRect" type="ColorRect" parent="." unique_id=1855583450]
+offset_left = 1870.0
+offset_right = 1970.0
+offset_bottom = 2160.0
+color = Color(0.67058825, 0.3647059, 0.3137255, 1)
+
+[node name="LeftRect" type="ColorRect" parent="." unique_id=1481721461]
+offset_right = 413.0
+offset_bottom = 2160.0
+color = Color(0.77254903, 0.4392157, 0.32941177, 1)
+
+[node name="RightRect" type="ColorRect" parent="." unique_id=424098844]
+offset_left = 3427.0
+offset_top = 1.0
+offset_right = 3840.0
+offset_bottom = 2161.0
+color = Color(0.77254903, 0.4392157, 0.32941177, 1)
+
+[node name="TopRect" type="ColorRect" parent="." unique_id=60399778]
+offset_right = 3840.0
+offset_bottom = 141.0
+color = Color(0.77254903, 0.4392157, 0.32941177, 1)
+
+[node name="HpBar" parent="." unique_id=639558305 instance=ExtResource("1_iklly")]
+offset_left = 2618.0
+offset_top = 27.4
+offset_right = 2658.0
+offset_bottom = 67.399956
+scale = Vector2(2.13, 2.13)
+
+[node name="HpBar2" parent="." unique_id=773496307 instance=ExtResource("1_iklly")]
+offset_left = 50.5
+offset_top = 27.4
+offset_right = 90.5
+offset_bottom = 67.399956
+scale = Vector2(2.13, 2.13)
+isOnLeftSide = true
