@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://djphyitnijdmj"]
+
+[ext_resource type="Script" uid="uid://damp4vjum0cuf" path="res://scripts/side_picker_ui.gd" id="1_mq0n5"]
+[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="1_nl50y"]
+
+[node name="SidePickerUI" type="CanvasLayer" unique_id=1502419660]
+
+[node name="Control" type="Control" parent="." unique_id=772604550]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_mq0n5")
+
+[node name="BgRect" type="ColorRect" parent="Control" unique_id=974749807]
+layout_mode = 0
+offset_right = 3840.0
+offset_bottom = 2160.0
+color = Color(0, 0, 0, 0.2)
+
+[node name="FgRect" type="ColorRect" parent="Control" unique_id=1235979788]
+layout_mode = 0
+offset_left = 384.0
+offset_top = 216.0
+offset_right = 3456.0
+offset_bottom = 1944.0
+color = Color(0, 0, 0, 0.39215687)
+
+[node name="Label" type="Label" parent="Control" unique_id=776778261]
+layout_mode = 0
+offset_left = 384.0
+offset_top = 316.0
+offset_right = 3456.0
+offset_bottom = 768.0
+theme_override_fonts/font = ExtResource("1_nl50y")
+theme_override_font_sizes/font_size = 128
+text = "On what side do you want to play?"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="Control" unique_id=1974820706]
+layout_mode = 0
+offset_left = 434.0
+offset_top = 868.0
+offset_right = 1895.0
+offset_bottom = 1628.0
+theme_override_fonts/font = ExtResource("1_nl50y")
+theme_override_font_sizes/font_size = 128
+text = "Left"
+
+[node name="Button2" type="Button" parent="Control" unique_id=1024883154]
+layout_mode = 0
+offset_left = 1945.0
+offset_top = 868.0
+offset_right = 3406.0
+offset_bottom = 1628.0
+theme_override_fonts/font = ExtResource("1_nl50y")
+theme_override_font_sizes/font_size = 128
+text = "Right"
