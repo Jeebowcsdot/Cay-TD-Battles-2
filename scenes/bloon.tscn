@@ -19,5 +19,5 @@ texture = ExtResource("2_cmarq")
 shape = SubResource("RectangleShape2D_emhme")
 
 [connection signal="area_entered" from="Bloon" to="Bloon" method="_on_area_entered"]
-[connection signal="body_entered" from="Bloon" to="Bloon" method="_on_body_entered"]
 [connection signal="body_entered" from="Bloon" to="." method="_on_bloon_body_entered"]
+[connection signal="body_entered" from="Bloon" to="Bloon" method="_on_body_entered"]
