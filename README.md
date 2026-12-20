@@ -1,4 +1,5 @@
 # Cay TD Battles 2
+<img width="1696" height="950" alt="Week 9 7 Screenshot" src="https://github.com/user-attachments/assets/30258ea5-d2fb-4610-8147-ee00e5c41a2c" />
 
 ## What is this Project?
 This is a fan-made remake of the game **Bloons TD Battles 2** by NinjaKiwi.  
@@ -22,3 +23,6 @@ for Linux) and the [game's source code](https://github.com/Jeebowcsdot/Cay-TD-Ba
 
 ## Controls
 Currently, the game's not playable. A playable player with towers to place will be implemented next week.
+
+## Note
+The map "Glade" is an image of the map Glade from Bloons TD Battles 2, it is not my artwork. It is currently just a placeholder: It'll be removed when I have enough maps.
