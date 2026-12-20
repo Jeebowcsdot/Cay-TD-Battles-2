@@ -1,1 +1,3 @@
-class_name GameManager
+extends Node
+
+var isOnLeftSide: bool

@@ -1,5 +1,4 @@
-extends PathFollow2D
-class_name Bloon
+class_name Bloon extends PathFollow2D
 
 # Statistics
 @export var hp: float = 1.0
@@ -9,8 +8,8 @@ class_name Bloon
 # Setup
 @export var HitboxSize: Vector2 = Vector2(120, 120)
 @export var HitboxPos: Vector2 = Vector2.ZERO
-@onready var Hitbox: CollisionShape2D = $Bloon/CollisionShape2D
-@onready var Area: Area2D = $Bloon
+@onready var Hitbox: CollisionShape2D = $Area2D/CollisionShape2D
+@onready var Area: Area2D = $Area2D
 
 func _ready() -> void:
 	Hitbox.shape.size = HitboxSize

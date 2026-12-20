@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bsleg76i011y"]
 
-[ext_resource type="PackedScene" uid="uid://k6b8eus7r10a" path="res://scenes/hp_bar.tscn" id="1_iklly"]
+[ext_resource type="PackedScene" uid="uid://k6b8eus7r10a" path="res://scenes/ui/hp_bar.tscn" id="1_iklly"]
 
 [node name="BorderUI" type="CanvasLayer" unique_id=534650358]
 

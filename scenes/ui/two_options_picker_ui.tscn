@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://djphyitnijdmj"]
 
-[ext_resource type="Script" uid="uid://damp4vjum0cuf" path="res://scripts/side_picker_ui.gd" id="1_cug2g"]
-[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="2_1u58n"]
+[ext_resource type="Script" uid="uid://damp4vjum0cuf" path="res://scripts/ui/two_options_picker.gd" id="1_t788k"]
+[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="2_7bgvt"]
 
 [node name="TwoOptionsPickerUI" type="CanvasLayer" unique_id=1502419660]
 
@@ -10,7 +10,7 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
-script = ExtResource("1_cug2g")
+script = ExtResource("1_t788k")
 labelText = "On what side do you want to play?"
 leftOption = "Left side"
 rightOption = "Right side"
@@ -35,7 +35,7 @@ offset_left = 384.0
 offset_top = 316.0
 offset_right = 3456.0
 offset_bottom = 768.0
-theme_override_fonts/font = ExtResource("2_1u58n")
+theme_override_fonts/font = ExtResource("2_7bgvt")
 theme_override_font_sizes/font_size = 128
 text = "Title"
 horizontal_alignment = 1
@@ -47,7 +47,7 @@ offset_left = 434.0
 offset_top = 868.0
 offset_right = 1895.0
 offset_bottom = 1628.0
-theme_override_fonts/font = ExtResource("2_1u58n")
+theme_override_fonts/font = ExtResource("2_7bgvt")
 theme_override_font_sizes/font_size = 128
 text = "Option 1"
 
@@ -57,6 +57,6 @@ offset_left = 1945.0
 offset_top = 868.0
 offset_right = 3406.0
 offset_bottom = 1628.0
-theme_override_fonts/font = ExtResource("2_1u58n")
+theme_override_fonts/font = ExtResource("2_7bgvt")
 theme_override_font_sizes/font_size = 128
 text = "Option 2"

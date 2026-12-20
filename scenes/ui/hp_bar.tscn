@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://k6b8eus7r10a"]
+
+[ext_resource type="Script" uid="uid://sg1gaypr0o0r" path="res://scripts/ui/hp_bar.gd" id="1_sxha3"]
+[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="3_vtg2q"]
+
+[sub_resource type="Shader" id="Shader_wupjp"]
+code = "shader_type canvas_item;
+
+uniform float edgeCutoff: hint_range(0.0, 0.71) = 0.67;
+uniform float s: hint_range(0.0, 1.0) = 0.1;
+const vec2 M = vec2(0.5, 0.5);
+uniform float c: hint_range(1.0, 20.0) = 13.75;
+
+bool isDiscarded(float a, float b) {
+	return (pow(c * a, 2.0) + pow(b, 2.0)) > pow(s, 2.0);
+}
+
+void fragment() {
+	COLOR = vec4(UV.x, 1.0 - UV.x, 0, 1);
+	
+	float sx = s / c;
+	float sy = s; 
+	if (
+		
+		(UV.x <= sx && UV.y <= sy
+		 && isDiscarded(UV.x - sx, UV.y - sy)) ||
+		
+		(UV.x <= sx && UV.y >= 1.0 - sy
+		 && isDiscarded(UV.x - sx, UV.y - 1.0 + sy)) ||
+		
+		(UV.x >= 1.0 - sx && UV.y >= 1.0 - sy
+		 && isDiscarded(UV.x - 1.0 + sx, UV.y - 1.0 + sy)) ||
+		
+		(UV.x >= 1.0 - sx && UV.y <= sy
+		 && isDiscarded(UV.x - 1.0 + sx, UV.y - sy))
+	)
+	{
+		discard;
+	}
+	//if (length(UV - M) >= edgeCutoff) {
+	//	COLOR.a = 0.0;
+	//}
+}
+"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jyhfs"]
+shader = SubResource("Shader_wupjp")
+shader_parameter/edgeCutoff = 0.67
+shader_parameter/s = 0.30000001425
+shader_parameter/c = 13.750000605625
+
+[node name="HpBar" type="Control" unique_id=639558305]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_sxha3")
+
+[node name="ShaderRect" type="ColorRect" parent="." unique_id=2023634870]
+material = SubResource("ShaderMaterial_jyhfs")
+layout_mode = 0
+offset_right = 550.0
+offset_bottom = 40.0
+color = Color(7.6407565e-07, 0.32611147, 0.06568678, 1)
+
+[node name="SubtractionRect" type="ColorRect" parent="." unique_id=103381397]
+layout_mode = 0
+offset_bottom = 40.0
+color = Color(0.3372549, 0.14509805, 0.101960786, 1)
+
+[node name="PlayerName" type="Label" parent="." unique_id=803313544]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 545.0
+offset_bottom = 40.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_vtg2q")
+theme_override_font_sizes/font_size = 32
+text = "Player Name"
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[node name="HpCount" type="Label" parent="." unique_id=642792711]
+layout_mode = 0
+offset_left = 5.0
+offset_right = 545.0
+offset_bottom = 40.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_fonts/font = ExtResource("3_vtg2q")
+theme_override_font_sizes/font_size = 32
+text = "150"
+vertical_alignment = 2

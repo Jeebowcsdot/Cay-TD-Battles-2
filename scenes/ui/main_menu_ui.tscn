@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://dgmioxwlehyyd"]
 
-[ext_resource type="Script" uid="uid://ckyxbm64uwb72" path="res://main_menu_ui.gd" id="1_rayio"]
-[ext_resource type="PackedScene" uid="uid://djphyitnijdmj" path="res://scenes/two_options_picker_ui.tscn" id="2_4pl3l"]
+[ext_resource type="Script" uid="uid://ckyxbm64uwb72" path="res://main_menu_ui.gd" id="1_3bauu"]
+[ext_resource type="PackedScene" uid="uid://djphyitnijdmj" path="res://scenes/ui/two_options_picker_ui.tscn" id="2_b8bkt"]
 
 [node name="MainMenuUI" type="Control" unique_id=773692842]
 layout_mode = 3
@@ -10,7 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-script = ExtResource("1_rayio")
+script = ExtResource("1_3bauu")
 
 [node name="Label" type="Label" parent="." unique_id=169639833]
 layout_mode = 0
@@ -28,7 +28,7 @@ offset_bottom = 435.0
 theme_override_font_sizes/font_size = 50
 text = "Play"
 
-[node name="SidePickerUI" parent="." unique_id=1502419660 instance=ExtResource("2_4pl3l")]
+[node name="SidePickerUI" parent="." unique_id=1502419660 instance=ExtResource("2_b8bkt")]
 visible = false
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
