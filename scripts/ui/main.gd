@@ -29,7 +29,8 @@ func _ready() -> void:
 			leftMap.position = Vector2(413, 141)
 			leftMap.scale = Vector2(0.92, 0.935)
 			rightMap.position = Vector2(3441, 141)
-			rightMap.scale = Vector2(-0.92, 0.935)
+			rightMap.scale = Vector2(0.92, 0.935)
+			rightMap.flip_map()
 	
 	onLeftSide = GameManager.isOnLeftSide
 	

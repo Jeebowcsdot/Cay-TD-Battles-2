@@ -6,13 +6,8 @@ func _ready() -> void:
 	mapTexture = $Glade.texture
 	textureFactor = 4.5
 	mapEnum = GameManager.maps.Glade
+	
+	mapSprites = [$Glade]
+	NodesToMirror = [$Path2D]
+	
 	super()
-
-#func _on_hover_area_mouse_entered() -> void:
-#	if !isPlayerSide:
-#		$ForbiddenControl.visible = true
-#		return
-#
-#func _on_hover_area_mouse_exited() -> void:
-#	if !isPlayerSide:
-#		$ForbiddenControl.visible = false
