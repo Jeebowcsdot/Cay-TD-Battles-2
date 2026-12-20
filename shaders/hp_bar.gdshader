@@ -31,7 +31,4 @@ void fragment() {
 	{
 		discard;
 	}
-	//if (length(UV - M) >= edgeCutoff) {
-	//	COLOR.a = 0.0;
-	//}
 }

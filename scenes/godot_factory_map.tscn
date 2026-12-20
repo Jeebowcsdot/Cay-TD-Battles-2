@@ -1,0 +1,93 @@
+[gd_scene format=3 uid="uid://cc5ptx0w2waok"]
+
+[ext_resource type="Script" uid="uid://bw8vvcxdmluna" path="res://scripts/godot_factory_map.gd" id="1_njpm3"]
+[ext_resource type="Texture2D" uid="uid://bivfdhgoymqcl" path="res://sprites/maps/bg_godot_factory_map.png" id="2_hgk6e"]
+[ext_resource type="Texture2D" uid="uid://b24plhlrjfari" path="res://sprites/maps/mg_godot_factory_map.png" id="3_n5q3h"]
+[ext_resource type="Texture2D" uid="uid://23qgu4s0vi7t" path="res://sprites/maps/fg_godot_factory_map.png" id="4_y4c77"]
+[ext_resource type="PackedScene" uid="uid://bptwwspgeyis2" path="res://scenes/bloon.tscn" id="5_n5q3h"]
+[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="6_y4c77"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_njpm3"]
+radius = 224.0558
+
+[sub_resource type="Curve2D" id="Curve2D_lrodc"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 113, 1, 0, 0, 0, 0, 112, 1304, 0, 0, 0, 0, 536, 1424, 0, 0, 0, 0, 504, 1720, 0, 0, 0, 0, 1400, 1848, 0, 0, 0, 0, 1448, 1528, 0, 0, 0, 0, 1720, 1584)
+}
+point_count = 7
+
+[node name="GodotFactoryMap" type="Node2D" unique_id=1952556952]
+script = ExtResource("1_njpm3")
+
+[node name="BgFactory" type="Sprite2D" parent="." unique_id=2027715403]
+position = Vector2(850, 1080)
+texture = ExtResource("2_hgk6e")
+
+[node name="MgFactory" type="Sprite2D" parent="." unique_id=308630441]
+position = Vector2(850, 1080)
+texture = ExtResource("3_n5q3h")
+
+[node name="FgFactory" type="Sprite2D" parent="." unique_id=1880887030]
+position = Vector2(850, 1080)
+texture = ExtResource("4_y4c77")
+
+[node name="CollisionBlocking" type="StaticBody2D" parent="." unique_id=1351231807]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="CollisionBlocking" unique_id=1704093760]
+polygon = PackedVector2Array(1527, 363, 1488, 430, 1399, 383, 1443, 323, 1310, 285, 1355, 181, 1496, 244, 1456, 315, 1526, 361)
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="CollisionBlocking" unique_id=1740845864]
+polygon = PackedVector2Array(365, 840, 268, 982, 378, 1030, 346, 1109, 454, 1181, 524, 1080, 436, 1013, 491, 937)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="CollisionBlocking" unique_id=580438573]
+polygon = PackedVector2Array(982, 180, 1010, 269, 1064, 312, 1161, 322, 1201, 274, 1100, 197, 1064, 139, 996, 132)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="CollisionBlocking" unique_id=614351827]
+polygon = PackedVector2Array(1323, 469, 1200, 362, 1275, 279, 1383, 424)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="CollisionBlocking" unique_id=2067008928]
+build_mode = 1
+polygon = PackedVector2Array(244, 92, 265, 1248, 620, 1365, 610, 1622, 1331, 1739, 1362, 1433, 1712, 1500, 1705, 1691, 1542, 1653, 1476, 1943, 415, 1762, 432, 1479, -5, 1323, 0, 88, 244, 89)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CollisionBlocking" unique_id=1122617841]
+position = Vector2(1074, 757)
+shape = SubResource("CircleShape2D_njpm3")
+
+[node name="Path2D" type="Path2D" parent="." unique_id=605858791]
+curve = SubResource("Curve2D_lrodc")
+
+[node name="TestBloon" parent="Path2D" unique_id=646082030 instance=ExtResource("5_n5q3h")]
+position = Vector2(113, 1)
+rotation = 1.5715638
+
+[node name="TestBloon2" parent="Path2D" unique_id=1997009232 instance=ExtResource("5_n5q3h")]
+position = Vector2(112.88673, 148.59833)
+rotation = 1.5715638
+progress = 147.6
+
+[node name="ForbiddenControl" type="Control" parent="." unique_id=1591264763]
+visible = false
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ForbiddenRect" type="ColorRect" parent="ForbiddenControl" unique_id=526170657]
+layout_mode = 0
+offset_right = 1683.0
+offset_bottom = 2169.0
+color = Color(1, 0.09411765, 0.0627451, 0.44705883)
+
+[node name="ForbiddenLabel" type="Label" parent="ForbiddenControl" unique_id=1582161920]
+layout_mode = 0
+offset_top = 597.0
+offset_right = 1680.0
+offset_bottom = 1563.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 40
+theme_override_fonts/font = ExtResource("6_y4c77")
+theme_override_font_sizes/font_size = 150
+text = "Wrong
+Side"
+horizontal_alignment = 1
+vertical_alignment = 1

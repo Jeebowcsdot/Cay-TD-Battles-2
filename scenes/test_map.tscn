@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c5sg7nfobxv6g"]
 
-[ext_resource type="Texture2D" uid="uid://jtc48l7v3bc5" path="res://Glade.png" id="1_6ulkd"]
+[ext_resource type="Texture2D" uid="uid://jtc48l7v3bc5" path="res://sprites/maps/Glade.png" id="1_6ulkd"]
 [ext_resource type="Script" uid="uid://cay74c3qq58jt" path="res://scripts/glade_test_map.gd" id="1_p21b5"]
 [ext_resource type="PackedScene" uid="uid://bptwwspgeyis2" path="res://scenes/bloon.tscn" id="2_fn2sa"]
 [ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="3_57l66"]

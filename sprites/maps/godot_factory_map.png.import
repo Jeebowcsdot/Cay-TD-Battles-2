@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://jtc48l7v3bc5"
-path="res://.godot/imported/Glade.png-db21cf0412407e784f22b76b2f004b10.ctex"
+uid="uid://mr8ph2xygqfl"
+path="res://.godot/imported/godot_factory_map.png-476b8bf465a38c49753b36b664698eb8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Glade.png"
-dest_files=["res://.godot/imported/Glade.png-db21cf0412407e784f22b76b2f004b10.ctex"]
+source_file="res://sprites/maps/godot_factory_map.png"
+dest_files=["res://.godot/imported/godot_factory_map.png-476b8bf465a38c49753b36b664698eb8.ctex"]
 
 [params]
 
