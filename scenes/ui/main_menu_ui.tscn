@@ -30,5 +30,15 @@ text = "Play"
 
 [node name="SidePickerUI" parent="." unique_id=1502419660 instance=ExtResource("2_b8bkt")]
 visible = false
+layout_mode = 0
+launchToGame = true
+
+[node name="MapPickerUI" parent="." unique_id=828329349 node_paths=PackedStringArray("nextNode") instance=ExtResource("2_b8bkt")]
+visible = false
+layout_mode = 0
+labelText = "What Map do you want to play on?"
+leftOption = "Glade"
+rightOption = "Godot Factory "
+nextNode = NodePath("../SidePickerUI")
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

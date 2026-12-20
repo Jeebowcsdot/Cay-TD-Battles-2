@@ -5,7 +5,6 @@
 [ext_resource type="Texture2D" uid="uid://b24plhlrjfari" path="res://sprites/maps/mg_godot_factory_map.png" id="3_n5q3h"]
 [ext_resource type="Texture2D" uid="uid://23qgu4s0vi7t" path="res://sprites/maps/fg_godot_factory_map.png" id="4_y4c77"]
 [ext_resource type="PackedScene" uid="uid://bptwwspgeyis2" path="res://scenes/bloon.tscn" id="5_n5q3h"]
-[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="6_y4c77"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_njpm3"]
 radius = 224.0558
@@ -16,7 +15,7 @@ _data = {
 }
 point_count = 7
 
-[node name="GodotFactoryMap" type="Node2D" unique_id=1952556952]
+[node name="Map" type="Node2D" unique_id=1952556952]
 script = ExtResource("1_njpm3")
 
 [node name="BgFactory" type="Sprite2D" parent="." unique_id=2027715403]
@@ -26,10 +25,6 @@ texture = ExtResource("2_hgk6e")
 [node name="MgFactory" type="Sprite2D" parent="." unique_id=308630441]
 position = Vector2(850, 1080)
 texture = ExtResource("3_n5q3h")
-
-[node name="FgFactory" type="Sprite2D" parent="." unique_id=1880887030]
-position = Vector2(850, 1080)
-texture = ExtResource("4_y4c77")
 
 [node name="CollisionBlocking" type="StaticBody2D" parent="." unique_id=1351231807]
 
@@ -65,29 +60,6 @@ position = Vector2(112.88673, 148.59833)
 rotation = 1.5715638
 progress = 147.6
 
-[node name="ForbiddenControl" type="Control" parent="." unique_id=1591264763]
-visible = false
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="ForbiddenRect" type="ColorRect" parent="ForbiddenControl" unique_id=526170657]
-layout_mode = 0
-offset_right = 1683.0
-offset_bottom = 2169.0
-color = Color(1, 0.09411765, 0.0627451, 0.44705883)
-
-[node name="ForbiddenLabel" type="Label" parent="ForbiddenControl" unique_id=1582161920]
-layout_mode = 0
-offset_top = 597.0
-offset_right = 1680.0
-offset_bottom = 1563.0
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 40
-theme_override_fonts/font = ExtResource("6_y4c77")
-theme_override_font_sizes/font_size = 150
-text = "Wrong
-Side"
-horizontal_alignment = 1
-vertical_alignment = 1
+[node name="FgFactory" type="Sprite2D" parent="." unique_id=1880887030]
+position = Vector2(850, 1080)
+texture = ExtResource("4_y4c77")

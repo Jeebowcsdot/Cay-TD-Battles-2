@@ -3,7 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://jtc48l7v3bc5" path="res://sprites/maps/Glade.png" id="1_6ulkd"]
 [ext_resource type="Script" uid="uid://cay74c3qq58jt" path="res://scripts/glade_test_map.gd" id="1_p21b5"]
 [ext_resource type="PackedScene" uid="uid://bptwwspgeyis2" path="res://scenes/bloon.tscn" id="2_fn2sa"]
-[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="3_57l66"]
 
 [sub_resource type="Curve2D" id="Curve2D_fn2sa"]
 _data = {
@@ -11,13 +10,8 @@ _data = {
 }
 point_count = 29
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_3jck7"]
-size = Vector2(4, 151)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_57l66"]
-size = Vector2(1683, 2169)
-
-[node name="GladeTestMap" type="Node2D" unique_id=1796660402]
+[node name="Map" type="Node2D" unique_id=1796660402]
+scale = Vector2(0.95, 0.95)
 script = ExtResource("1_p21b5")
 
 [node name="Glade" type="Sprite2D" parent="." unique_id=1193474105]
@@ -31,53 +25,3 @@ curve = SubResource("Curve2D_fn2sa")
 [node name="TestBloon" parent="Path2D" unique_id=646082030 instance=ExtResource("2_fn2sa")]
 position = Vector2(1788, 307)
 rotation = -2.807497
-
-[node name="TestBloon2" parent="Path2D" unique_id=619849071 instance=ExtResource("2_fn2sa")]
-position = Vector2(1788, 307)
-rotation = -2.807497
-
-[node name="ExitArea" type="Area2D" parent="." unique_id=1822041817]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="ExitArea" unique_id=2143350928]
-position = Vector2(0, 1606.5)
-shape = SubResource("RectangleShape2D_3jck7")
-
-[node name="HoverArea" type="Area2D" parent="." unique_id=992660884]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="HoverArea" unique_id=1272967527]
-position = Vector2(841, 1084)
-shape = SubResource("RectangleShape2D_57l66")
-debug_color = Color(0, 1, 0, 0.16470589)
-
-[node name="ForbiddenControl" type="Control" parent="." unique_id=1456917532]
-visible = false
-layout_mode = 3
-anchors_preset = 0
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="ForbiddenRect" type="ColorRect" parent="ForbiddenControl" unique_id=770407034]
-layout_mode = 0
-offset_right = 1683.0
-offset_bottom = 2169.0
-color = Color(1, 0.09411765, 0.0627451, 0.44705883)
-
-[node name="Label" type="Label" parent="ForbiddenControl" unique_id=1800121686]
-layout_mode = 0
-offset_top = 597.0
-offset_right = 1680.0
-offset_bottom = 1563.0
-theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 40
-theme_override_fonts/font = ExtResource("3_57l66")
-theme_override_font_sizes/font_size = 150
-text = "Wrong
-Side"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[connection signal="body_entered" from="ExitArea" to="." method="_on_exit_area_body_entered"]
-[connection signal="body_entered" from="ExitArea" to="Path2D/TestBloon" method="_on_exit_bloon_entered"]
-[connection signal="mouse_entered" from="HoverArea" to="." method="_on_hover_area_mouse_entered"]
-[connection signal="mouse_entered" from="HoverArea" to="Path2D/TestBloon" method="_on_hover_area_mouse_entered"]
-[connection signal="mouse_exited" from="HoverArea" to="." method="_on_hover_area_mouse_exited"]

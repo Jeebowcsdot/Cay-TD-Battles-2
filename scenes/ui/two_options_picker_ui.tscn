@@ -3,9 +3,7 @@
 [ext_resource type="Script" uid="uid://damp4vjum0cuf" path="res://scripts/ui/two_options_picker.gd" id="1_t788k"]
 [ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="2_7bgvt"]
 
-[node name="TwoOptionsPickerUI" type="CanvasLayer" unique_id=1502419660]
-
-[node name="Control" type="Control" parent="." unique_id=772604550]
+[node name="TwoOptionsPickerUI" type="Control" unique_id=772604550]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
@@ -15,13 +13,13 @@ labelText = "On what side do you want to play?"
 leftOption = "Left side"
 rightOption = "Right side"
 
-[node name="BgRect" type="ColorRect" parent="Control" unique_id=974749807]
+[node name="BgRect" type="ColorRect" parent="." unique_id=974749807]
 layout_mode = 0
 offset_right = 3840.0
 offset_bottom = 2160.0
 color = Color(0, 0, 0, 0.2)
 
-[node name="FgRect" type="ColorRect" parent="Control" unique_id=1235979788]
+[node name="FgRect" type="ColorRect" parent="." unique_id=1235979788]
 layout_mode = 0
 offset_left = 384.0
 offset_top = 216.0
@@ -29,7 +27,7 @@ offset_right = 3456.0
 offset_bottom = 1944.0
 color = Color(0, 0, 0, 0.39215687)
 
-[node name="Label" type="Label" parent="Control" unique_id=776778261]
+[node name="Label" type="Label" parent="." unique_id=776778261]
 layout_mode = 0
 offset_left = 384.0
 offset_top = 316.0
@@ -41,7 +39,7 @@ text = "Title"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="ButtonLeft" type="Button" parent="Control" unique_id=1974820706]
+[node name="ButtonLeft" type="Button" parent="." unique_id=1974820706]
 layout_mode = 0
 offset_left = 434.0
 offset_top = 868.0
@@ -51,7 +49,7 @@ theme_override_fonts/font = ExtResource("2_7bgvt")
 theme_override_font_sizes/font_size = 128
 text = "Option 1"
 
-[node name="ButtonRight" type="Button" parent="Control" unique_id=1024883154]
+[node name="ButtonRight" type="Button" parent="." unique_id=1024883154]
 layout_mode = 0
 offset_left = 1945.0
 offset_top = 868.0

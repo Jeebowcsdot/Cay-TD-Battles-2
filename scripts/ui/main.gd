@@ -4,11 +4,38 @@ var onLeftSide: bool = true
 var playerSide: Node2D
 
 func _ready() -> void:
+	var leftMap: Maps
+	var rightMap: Maps
+	
+	match GameManager.selectedMap:
+		
+		GameManager.maps.Glade:
+			
+			leftMap = load("res://scenes/test_map.tscn").instantiate()
+			rightMap = load("res://scenes/test_map.tscn").instantiate()
+			add_child(leftMap)
+			add_child(rightMap)
+			
+			leftMap.position = Vector2(273, 143)
+			rightMap.position = Vector2(1909, 108)
+		
+		GameManager.maps.GodotFactory:
+			
+			leftMap = load("res://scenes/godot_factory_map.tscn").instantiate()
+			rightMap = load("res://scenes/godot_factory_map.tscn").instantiate()
+			add_child(leftMap)
+			add_child(rightMap)
+			
+			leftMap.position = Vector2(413, 141)
+			leftMap.scale = Vector2(0.92, 0.935)
+			rightMap.position = Vector2(3441, 141)
+			rightMap.scale = Vector2(-0.92, 0.935)
+	
 	onLeftSide = GameManager.isOnLeftSide
 	
 	if onLeftSide:
-		playerSide = $TestMapLeft
-		$TestMapLeft.isPlayerSide = true
+		playerSide = $Map
+		$Map.isPlayerSide = true
 	else:
-		playerSide = $TestMapRight
-		$TestMapRight.isPlayerSide = true
+		playerSide = $"@Node2D@9"
+		$"@Node2D@9".isPlayerSide = true
