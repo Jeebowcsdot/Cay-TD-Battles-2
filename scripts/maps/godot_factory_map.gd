@@ -7,7 +7,8 @@ func _ready() -> void:
 	textureFactor = 1.0
 	mapEnum = GameManager.maps.GodotFactory
 	
-	mapSprites = [$BgFactory, $MgFactory, $FgFactory]
+	mapSprites = [$BgFactory, $MgFactory, $FgFactory, 
+		$AlGodotFactoryMap, $LiGodotFactoryMap]
 	NodesToMirror = [$CollisionBlocking, $Path2D]
 	
 	super()
