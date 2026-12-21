@@ -1,4 +1,5 @@
 # Cay TD Battles 2
+<img width="1693" height="951" alt="Week 10 1 Screenshot" src="https://github.com/user-attachments/assets/88cc9137-f10e-4e12-935f-57806529dde6" />
 
 ## What is this Project?
 This is a fan-made remake of the game **Bloons TD Battles 2** by NinjaKiwi.  
