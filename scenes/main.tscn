@@ -15,5 +15,4 @@ position = Vector2(344, 148)
 scale = Vector2(0.93, 0.93)
 
 [node name="Map2" parent="." unique_id=1952556952 instance=ExtResource("3_jyhfs")]
-visible = false
 position = Vector2(344, 148)

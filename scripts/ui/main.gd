@@ -4,6 +4,9 @@ var onLeftSide: bool = true
 var playerSide: Node2D
 
 func _ready() -> void:
+	var ml: MapLoader = MapLoader.new()
+	ml.load_maps()
+	
 	var leftMap: Maps
 	var rightMap: Maps
 	
