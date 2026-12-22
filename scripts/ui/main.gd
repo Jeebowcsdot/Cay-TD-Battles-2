@@ -11,8 +11,8 @@ func _ready() -> void:
 		
 		GameManager.maps.Glade:
 			
-			leftMap = load("res://scenes/test_map.tscn").instantiate()
-			rightMap = load("res://scenes/test_map.tscn").instantiate()
+			leftMap = load("res://scenes/maps/test_map.tscn").instantiate()
+			rightMap = load("res://scenes/maps/test_map.tscn").instantiate()
 			add_child(leftMap)
 			add_child(rightMap)
 			
@@ -21,15 +21,16 @@ func _ready() -> void:
 		
 		GameManager.maps.GodotFactory:
 			
-			leftMap = load("res://scenes/godot_factory_map.tscn").instantiate()
-			rightMap = load("res://scenes/godot_factory_map.tscn").instantiate()
+			leftMap = load("res://scenes/maps/godot_factory_map.tscn").instantiate()
+			rightMap = load("res://scenes/maps/godot_factory_map.tscn").instantiate()
 			add_child(leftMap)
 			add_child(rightMap)
 			
 			leftMap.position = Vector2(413, 141)
 			leftMap.scale = Vector2(0.92, 0.935)
 			rightMap.position = Vector2(3441, 141)
-			rightMap.scale = Vector2(-0.92, 0.935)
+			rightMap.scale = Vector2(0.92, 0.935)
+			rightMap.flip_map()
 	
 	onLeftSide = GameManager.isOnLeftSide
 	

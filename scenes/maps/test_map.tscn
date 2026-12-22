@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://c5sg7nfobxv6g"]
 
-[ext_resource type="Texture2D" uid="uid://jtc48l7v3bc5" path="res://sprites/maps/Glade.png" id="1_6ulkd"]
-[ext_resource type="Script" uid="uid://cay74c3qq58jt" path="res://scripts/glade_test_map.gd" id="1_p21b5"]
-[ext_resource type="PackedScene" uid="uid://bptwwspgeyis2" path="res://scenes/bloon.tscn" id="2_fn2sa"]
+[ext_resource type="Script" uid="uid://cay74c3qq58jt" path="res://scripts/maps/glade_test_map.gd" id="1_o3n0h"]
+[ext_resource type="Texture2D" uid="uid://jtc48l7v3bc5" path="res://sprites/maps/Glade.png" id="2_38prr"]
+[ext_resource type="PackedScene" uid="uid://bptwwspgeyis2" path="res://scenes/bloon.tscn" id="3_a3b3n"]
 
 [sub_resource type="Curve2D" id="Curve2D_fn2sa"]
 _data = {
@@ -11,17 +11,17 @@ _data = {
 point_count = 29
 
 [node name="Map" type="Node2D" unique_id=1796660402]
-scale = Vector2(0.95, 0.95)
-script = ExtResource("1_p21b5")
+scale = Vector2(0.85, 0.85)
+script = ExtResource("1_o3n0h")
 
 [node name="Glade" type="Sprite2D" parent="." unique_id=1193474105]
 position = Vector2(839.5, 1081.9225)
 scale = Vector2(4.5, 4.5)
-texture = ExtResource("1_6ulkd")
+texture = ExtResource("2_38prr")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=880839792]
 curve = SubResource("Curve2D_fn2sa")
 
-[node name="TestBloon" parent="Path2D" unique_id=646082030 instance=ExtResource("2_fn2sa")]
+[node name="TestBloon" parent="Path2D" unique_id=646082030 instance=ExtResource("3_a3b3n")]
 position = Vector2(1788, 307)
 rotation = -2.807497

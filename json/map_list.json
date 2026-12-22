@@ -1,0 +1,16 @@
+{
+	"maps": [
+		{
+			"id": 0,
+			"name": "Glade",
+			"path": "res://scenes/maps/test_map.tscn",
+			"mirrored": false
+		},
+		{
+			"id": 1,
+			"name": "Godot Factory",
+			"path": "res://scenes/maps/godot_factory_map.tscn",
+			"mirrored": true
+		}
+	]
+}

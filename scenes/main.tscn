@@ -1,9 +1,19 @@
 [gd_scene format=3 uid="uid://cdlhka3qp78tw"]
 
 [ext_resource type="Script" uid="uid://uxicmv54iesq" path="res://scripts/ui/main.gd" id="1_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://cc5ptx0w2waok" path="res://scenes/maps/godot_factory_map.tscn" id="3_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://bsleg76i011y" path="res://scenes/ui/border_ui.tscn" id="3_sugp2"]
+[ext_resource type="PackedScene" uid="uid://c5sg7nfobxv6g" path="res://scenes/maps/test_map.tscn" id="4_tbgi4"]
 
 [node name="Main" type="Node2D" unique_id=1305029450]
 script = ExtResource("1_tbgi4")
 
 [node name="BorderUI" parent="." unique_id=534650358 instance=ExtResource("3_sugp2")]
+
+[node name="Map" parent="." unique_id=1796660402 instance=ExtResource("4_tbgi4")]
+position = Vector2(344, 148)
+scale = Vector2(0.93, 0.93)
+
+[node name="Map2" parent="." unique_id=1952556952 instance=ExtResource("3_jyhfs")]
+visible = false
+position = Vector2(344, 148)

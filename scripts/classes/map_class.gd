@@ -1,12 +1,14 @@
 class_name Maps extends Node2D
 
 # Information
-var points: Array[Vector2] = []
+#var points: Array[Vector2] = []
 var exitAreaPos: Vector2 # SET
 var exitAreaSize: Vector2 # SET
 var isPlayerSide: bool = false
 var textureFactor: float = 1.0 # SET
 var mapEnum: GameManager.maps # SET
+#var mirrorMap: bool = false
+#var mirrorSide: bool = false
 
 # Stats
 var hp: int = 150
@@ -14,6 +16,8 @@ var hp: int = 150
 # Nodes
 var ForbiddenControl: Control
 var mapTexture: Texture2D # SET
+var mapSprites: Array[Sprite2D] # SET
+var NodesToMirror: Array[Node2D] # SET
 
 func _ready() -> void:
 	# Spawn Exit Area
@@ -60,6 +64,15 @@ func _ready() -> void:
 	cs_f.shape.size = cr.size
 	cs_f.position = cr.size / 2
 	a_f.add_child(cs_f)
+
+func flip_map() -> void:
+	for s in mapSprites:
+		s.flip_h = true
+	for n in NodesToMirror:
+		n.scale = Vector2(- abs(n.scale.x), n.scale.y)
+		n.position.x += mapTexture.get_size().x
+	position.x = 1900
+	
 
 func on_exit_bloon_entered(area: Area2D) -> void:
 	if area.get_parent().is_in_group("Bloons") and isPlayerSide:
