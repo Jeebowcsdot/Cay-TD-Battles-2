@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://ndnn4xcuirva"]
+
+[ext_resource type="Script" uid="uid://bude4opwr0why" path="res://scripts/ui/map_display_ui.gd" id="1_tja41"]
+[ext_resource type="Texture2D" uid="uid://mr8ph2xygqfl" path="res://sprites/maps/godot_factory_map.png" id="2_20y7v"]
+[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="3_ytrps"]
+
+[node name="MapDisplayUI" type="Control" unique_id=1575721059]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_tja41")
+
+[node name="BgRect" type="ColorRect" parent="." unique_id=1986544988]
+layout_mode = 0
+offset_right = 3846.0
+offset_bottom = 2158.0
+color = Color(0, 0, 0, 0.19607843)
+
+[node name="FrameRect" type="ColorRect" parent="." unique_id=1271419375]
+layout_mode = 0
+offset_left = 416.5
+offset_top = 285.0
+offset_right = 1636.5
+offset_bottom = 1875.0
+color = Color(0, 0, 0, 0.24705882)
+
+[node name="MgRect" type="ColorRect" parent="." unique_id=459630008]
+layout_mode = 0
+offset_left = 376.5
+offset_top = 245.0
+offset_right = 3463.5
+offset_bottom = 1915.0
+color = Color(0, 0, 0, 0.39215687)
+
+[node name="MapTextureRect" type="TextureRect" parent="." unique_id=46038607]
+layout_mode = 0
+offset_left = 426.5
+offset_top = 295.0
+offset_right = 1626.5
+offset_bottom = 1865.0
+texture = ExtResource("2_20y7v")
+expand_mode = 1
+
+[node name="HeaderLabel" type="Label" parent="." unique_id=2038847400]
+layout_mode = 0
+offset_left = 1676.5
+offset_top = 295.0
+offset_right = 3413.5
+offset_bottom = 593.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("3_ytrps")
+theme_override_font_sizes/font_size = 128
+text = "Godot Factory"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DescriptionLabel" type="Label" parent="." unique_id=1140984031]
+layout_mode = 0
+offset_left = 1676.5
+offset_top = 643.0
+offset_right = 3454.5
+offset_bottom = 1523.0
+theme_override_fonts/font = ExtResource("3_ytrps")
+theme_override_font_sizes/font_size = 64
+text = "An abandoned, dusty and old factory. The godot factory
+is where the countless of unfinished game projects of
+Godot developers end up on.
+
+It's an intermediate map: Both players will on average
+have less money and the rounds will be shorter than
+ usual."
+
+[node name="PlayButton" type="Button" parent="." unique_id=1815270816]
+layout_mode = 0
+offset_left = 1986.5
+offset_top = 1538.0
+offset_right = 3103.5
+offset_bottom = 1879.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 32
+theme_override_fonts/font = ExtResource("3_ytrps")
+theme_override_font_sizes/font_size = 128
+text = "Play!"
+
+[node name="LeftButton" type="Button" parent="." unique_id=1253055888]
+layout_mode = 0
+offset_left = 1676.5
+offset_top = 1540.0
+offset_right = 1976.5
+offset_bottom = 1878.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 32
+theme_override_fonts/font = ExtResource("3_ytrps")
+theme_override_font_sizes/font_size = 128
+text = "<"
+
+[node name="RightButton" type="Button" parent="." unique_id=822226809]
+layout_mode = 0
+offset_left = 3113.5
+offset_top = 1538.0
+offset_right = 3413.5
+offset_bottom = 1882.0
+theme_override_constants/outline_size = 32
+theme_override_fonts/font = ExtResource("3_ytrps")
+theme_override_font_sizes/font_size = 128
+text = ">"

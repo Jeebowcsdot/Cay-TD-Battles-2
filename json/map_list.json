@@ -2,13 +2,19 @@
 	"maps": [
 		{
 			"id": 0,
+			"texture": "res://sprites/maps/Glade.png",
 			"name": "Glade",
+			"xPos": 270.0,
+			"description": "It's Glade from hit-game Battles 2! \n The map's a low quality image of the exact map. \n its only a temporary placeholder, it'll be removed \n in later releases.",
 			"path": "res://scenes/maps/test_map.tscn",
 			"mirrored": false
 		},
 		{
 			"id": 1,
+			"texture": "res://sprites/maps/godot_factory_map.png",
 			"name": "Godot Factory",
+			"xPos": 380.0,
+			"description": "An abandoned, dusty and old factory. The godot factory \n is where the countless of unfinished game projects of \n Godot developers end up on. \n \n It's an intermediate map: Both players will on average \n have less money and the rounds will be shorter than \n usual.",
 			"path": "res://scenes/maps/godot_factory_map.tscn",
 			"mirrored": true
 		}

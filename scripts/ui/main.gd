@@ -7,30 +7,16 @@ func _ready() -> void:
 	var leftMap: Maps
 	var rightMap: Maps
 	
-	match GameManager.selectedMap:
-		
-		GameManager.maps.Glade:
-			
-			leftMap = load("res://scenes/maps/test_map.tscn").instantiate()
-			rightMap = load("res://scenes/maps/test_map.tscn").instantiate()
-			add_child(leftMap)
-			add_child(rightMap)
-			
-			leftMap.position = Vector2(273, 143)
-			rightMap.position = Vector2(1909, 108)
-		
-		GameManager.maps.GodotFactory:
-			
-			leftMap = load("res://scenes/maps/godot_factory_map.tscn").instantiate()
-			rightMap = load("res://scenes/maps/godot_factory_map.tscn").instantiate()
-			add_child(leftMap)
-			add_child(rightMap)
-			
-			leftMap.position = Vector2(413, 141)
-			leftMap.scale = Vector2(0.92, 0.935)
-			rightMap.position = Vector2(3441, 141)
-			rightMap.scale = Vector2(0.92, 0.935)
-			rightMap.flip_map()
+	leftMap = load(GameManager.ml.allMapsPath[GameManager.selectedMap]).instantiate()
+	rightMap = load(GameManager.ml.allMapsPath[GameManager.selectedMap]).instantiate()
+	add_child(leftMap)
+	add_child(rightMap)
+	leftMap.position = Vector2(GameManager.ml.allMapsXPos[GameManager.selectedMap], 130)
+	rightMap.position = Vector2(GameManager.ml.allMapsXPos[GameManager.selectedMap]
+	+ rightMap.textureFactor.x * rightMap.mapTexture.get_size().x, 130)
+	
+	if GameManager.ml.allMapsBool[GameManager.selectedMap] == true:
+		rightMap.flip_map()
 	
 	onLeftSide = GameManager.isOnLeftSide
 	

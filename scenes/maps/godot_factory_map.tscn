@@ -18,7 +18,7 @@ _data = {
 point_count = 7
 
 [node name="Map" type="Node2D" unique_id=1952556952]
-scale = Vector2(0.95, 0.95)
+scale = Vector2(0.91, 0.94)
 script = ExtResource("1_s24wv")
 
 [node name="BgFactory" type="Sprite2D" parent="." unique_id=2027715403]
