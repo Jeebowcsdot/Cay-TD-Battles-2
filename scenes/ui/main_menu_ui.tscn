@@ -1,8 +1,10 @@
 [gd_scene format=3 uid="uid://dgmioxwlehyyd"]
 
 [ext_resource type="Script" uid="uid://ckyxbm64uwb72" path="res://main_menu_ui.gd" id="1_3bauu"]
+[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="2_02l8k"]
 [ext_resource type="PackedScene" uid="uid://djphyitnijdmj" path="res://scenes/ui/two_options_picker_ui.tscn" id="2_b8bkt"]
 [ext_resource type="PackedScene" uid="uid://ndnn4xcuirva" path="res://scenes/ui/map_display_ui.tscn" id="3_b8bkt"]
+[ext_resource type="Texture2D" uid="uid://var44iv00pu2" path="res://sprites/Cay TD Battles :3 Logo.png" id="4_qegi1"]
 
 [node name="MainMenuUI" type="Control" unique_id=773692842]
 layout_mode = 3
@@ -13,20 +15,15 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_3bauu")
 
-[node name="Label" type="Label" parent="." unique_id=169639833]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 23.0
-theme_override_font_sizes/font_size = 64
-text = "Cay TD Battles 2"
-
 [node name="Button" type="Button" parent="." unique_id=1942149442]
 layout_mode = 0
-offset_left = 312.0
-offset_top = 225.0
-offset_right = 825.0
-offset_bottom = 435.0
-theme_override_font_sizes/font_size = 50
+offset_left = 710.0
+offset_top = 1280.0
+offset_right = 3130.0
+offset_bottom = 1630.0
+theme_override_constants/outline_size = 32
+theme_override_fonts/font = ExtResource("2_02l8k")
+theme_override_font_sizes/font_size = 200
 text = "Play"
 
 [node name="SidePickerUI" parent="." unique_id=1502419660 instance=ExtResource("2_b8bkt")]
@@ -46,5 +43,26 @@ nextNode = NodePath("../SidePickerUI")
 visible = false
 layout_mode = 1
 sp = NodePath("../SidePickerUI")
+
+[node name="LogoTextureRect" type="TextureRect" parent="." unique_id=1253358715]
+layout_mode = 0
+offset_left = 710.0
+offset_top = 100.0
+offset_right = 3130.0
+offset_bottom = 1180.0
+texture = ExtResource("4_qegi1")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=2047096783]
+layout_mode = 0
+offset_left = 710.0
+offset_top = 1180.0
+offset_right = 3130.0
+offset_bottom = 1280.0
+theme_override_fonts/font = ExtResource("2_02l8k")
+theme_override_font_sizes/font_size = 32
+text = "Terra Week 10 edition - v0.0.2
+By Jeebowcsdot"
+horizontal_alignment = 2
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
