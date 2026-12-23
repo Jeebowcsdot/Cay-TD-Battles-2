@@ -3,18 +3,19 @@ class_name Maps extends Node2D
 # Information
 var exitAreaPos: Vector2 # SET
 var exitAreaSize: Vector2 # SET
-var isPlayerSide: bool = false
 var textureFactor: Vector2 = Vector2.ONE # SET
+var mapFactor: Vector2 = Vector2.ONE # SET
 var mapEnum: GameManager.maps # SET
+var isPlayerSide: bool = false
 
 # Stats
 var hp: int = 150
 
 # Nodes
-var ForbiddenControl: Control
 var mapTexture: Texture2D # SET
 var mapSprites: Array[Sprite2D] # SET
 var NodesToMirror: Array[Node2D] # SET
+var ForbiddenControl: Control
 
 func _ready() -> void:
 	## Spawn Exit Area
@@ -31,7 +32,7 @@ func _ready() -> void:
 	## Spawn Forbidden Indicator
 	var c: Control = Control.new()
 	ForbiddenControl = c
-	c.scale = Vector2(2.0, 2.0) - textureFactor
+	c.scale = Vector2(2.0, 2.0) - mapFactor
 	add_child(c)
 	
 	var cr: ColorRect = ColorRect.new()
@@ -61,6 +62,7 @@ func _ready() -> void:
 	cs_f.shape = RectangleShape2D.new()
 	cs_f.shape.size = cr.size
 	cs_f.position = cr.size / 2
+	cs_f.scale = Vector2(2.0, 2.0) - mapFactor
 	a_f.add_child(cs_f)
 
 func flip_map() -> void:
