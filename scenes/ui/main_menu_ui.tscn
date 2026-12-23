@@ -15,6 +15,27 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_3bauu")
 
+[node name="LogoTextureRect" type="TextureRect" parent="." unique_id=1253358715]
+layout_mode = 0
+offset_left = 710.0
+offset_top = 100.0
+offset_right = 3130.0
+offset_bottom = 1180.0
+texture = ExtResource("4_qegi1")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=2047096783]
+layout_mode = 0
+offset_left = 710.0
+offset_top = 1180.0
+offset_right = 3130.0
+offset_bottom = 1280.0
+theme_override_fonts/font = ExtResource("2_02l8k")
+theme_override_font_sizes/font_size = 32
+text = "Terra Week 10 edition - v0.0.2
+By Jeebowcsdot"
+horizontal_alignment = 2
+
 [node name="Button" type="Button" parent="." unique_id=1942149442]
 layout_mode = 0
 offset_left = 710.0
@@ -43,26 +64,5 @@ nextNode = NodePath("../SidePickerUI")
 visible = false
 layout_mode = 1
 sp = NodePath("../SidePickerUI")
-
-[node name="LogoTextureRect" type="TextureRect" parent="." unique_id=1253358715]
-layout_mode = 0
-offset_left = 710.0
-offset_top = 100.0
-offset_right = 3130.0
-offset_bottom = 1180.0
-texture = ExtResource("4_qegi1")
-expand_mode = 1
-
-[node name="Label" type="Label" parent="." unique_id=2047096783]
-layout_mode = 0
-offset_left = 710.0
-offset_top = 1180.0
-offset_right = 3130.0
-offset_bottom = 1280.0
-theme_override_fonts/font = ExtResource("2_02l8k")
-theme_override_font_sizes/font_size = 32
-text = "Terra Week 10 edition - v0.0.2
-By Jeebowcsdot"
-horizontal_alignment = 2
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
