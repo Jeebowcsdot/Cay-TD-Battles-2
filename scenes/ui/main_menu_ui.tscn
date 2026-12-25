@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dgmioxwlehyyd"]
 
-[ext_resource type="Script" uid="uid://ckyxbm64uwb72" path="res://main_menu_ui.gd" id="1_3bauu"]
+[ext_resource type="Script" uid="uid://ckyxbm64uwb72" path="res://scripts/ui/main_menu_ui.gd" id="1_3bauu"]
 [ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="2_02l8k"]
 [ext_resource type="PackedScene" uid="uid://djphyitnijdmj" path="res://scenes/ui/two_options_picker_ui.tscn" id="2_b8bkt"]
 [ext_resource type="PackedScene" uid="uid://ndnn4xcuirva" path="res://scenes/ui/map_display_ui.tscn" id="3_b8bkt"]
