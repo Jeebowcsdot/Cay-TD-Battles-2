@@ -1,24 +1,27 @@
 {
 	"rounds": [
 	{
-		"1": [
+		"round": 1,
+		"data": [
 			{
-				"bloon": 0,
+				"yarn": 0,
 				"count": 35,
 				"time": 0,
 				"spacing": 1.0
 			}
-		],
-		
-		"2": [
+		]
+	},
+	{
+		"round": 2,
+		"data": [
 			{
-				"bloon": 0,
+				"yarn": 0,
 				"count": 35,
 				"time": 0,
 				"spacing": 1.0
 			},
 			{
-				"bloon": 1,
+				"yarn": 1,
 				"count": 18,
 				"time": 9.6,
 				"spacing": 0.25

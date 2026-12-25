@@ -4,6 +4,9 @@ var onLeftSide: bool = true
 var playerSide: Node2D
 
 func _ready() -> void:
+	var rl: roundsLoader = roundsLoader.new()
+	rl.load_rounds()
+	
 	var leftMap: Maps
 	var rightMap: Maps
 	
