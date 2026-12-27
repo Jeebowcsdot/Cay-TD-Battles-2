@@ -1,0 +1,32 @@
+{
+	"rounds": [
+	{
+		"round": 1,
+		"data": [
+			{
+				"yarn": 0,
+				"count": 35,
+				"time": 0,
+				"spacing": 1.0
+			}
+		]
+	},
+	{
+		"round": 2,
+		"data": [
+			{
+				"yarn": 0,
+				"count": 35,
+				"time": 0,
+				"spacing": 1.0
+			},
+			{
+				"yarn": 1,
+				"count": 18,
+				"time": 9.6,
+				"spacing": 0.25
+			}
+		]
+	}
+	]
+}

@@ -1,26 +1,24 @@
 class_name Maps extends Node2D
 
 # Information
-#var points: Array[Vector2] = []
 var exitAreaPos: Vector2 # SET
 var exitAreaSize: Vector2 # SET
-var isPlayerSide: bool = false
-var textureFactor: float = 1.0 # SET
+var textureFactor: Vector2 = Vector2.ONE # SET
+var mapFactor: Vector2 = Vector2.ONE # SET
 var mapEnum: GameManager.maps # SET
-#var mirrorMap: bool = false
-#var mirrorSide: bool = false
+var isPlayerSide: bool = false
 
 # Stats
 var hp: int = 150
 
 # Nodes
-var ForbiddenControl: Control
 var mapTexture: Texture2D # SET
 var mapSprites: Array[Sprite2D] # SET
 var NodesToMirror: Array[Node2D] # SET
+var ForbiddenControl: Control
 
 func _ready() -> void:
-	# Spawn Exit Area
+	## Spawn Exit Area
 	var a_e: Area2D = Area2D.new()
 	a_e.position = exitAreaPos
 	a_e.area_entered.connect(on_exit_bloon_entered)
@@ -31,9 +29,10 @@ func _ready() -> void:
 	cs_e.shape.size = exitAreaSize
 	a_e.add_child(cs_e)
 	
-	# Spawn Forbidden Indicator
+	## Spawn Forbidden Indicator
 	var c: Control = Control.new()
 	ForbiddenControl = c
+	c.scale = Vector2(2.0, 2.0) - mapFactor
 	add_child(c)
 	
 	var cr: ColorRect = ColorRect.new()
@@ -63,6 +62,7 @@ func _ready() -> void:
 	cs_f.shape = RectangleShape2D.new()
 	cs_f.shape.size = cr.size
 	cs_f.position = cr.size / 2
+	cs_f.scale = Vector2(2.0, 2.0) - mapFactor
 	a_f.add_child(cs_f)
 
 func flip_map() -> void:
@@ -71,7 +71,6 @@ func flip_map() -> void:
 	for n in NodesToMirror:
 		n.scale = Vector2(- abs(n.scale.x), n.scale.y)
 		n.position.x += mapTexture.get_size().x
-	position.x = 1900
 	
 
 func on_exit_bloon_entered(area: Area2D) -> void:

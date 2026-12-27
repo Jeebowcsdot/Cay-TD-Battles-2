@@ -1,8 +1,12 @@
 class_name MapLoader extends Node
 
 const JSON_PATH := "res://json/map_list.json"
-var allMapPaths: Array[String] = []
-var allMapsDict: Dictionary{GameManager.maps: String}
+var allMapsPath: Dictionary[GameManager.maps, String]
+var allMapsXPos: Dictionary[GameManager.maps, float]
+var allMapsTexture: Dictionary[GameManager.maps, String]
+var allMapsDescription: Dictionary[GameManager.maps, String]
+var allMapsName: Dictionary[GameManager.maps, String]
+var allMapsBool: Dictionary[GameManager.maps, bool]
 
 func load_maps() -> void:
 	if !FileAccess.file_exists(JSON_PATH):
@@ -13,7 +17,22 @@ func load_maps() -> void:
 	var data = JSON.parse_string(file.get_as_text())
 
 	for i in data.get("maps"):
-		var mapDict: Dictionary = i as Dictionary
-		allMapPaths.append(mapDict["path"])
+		var dict: Dictionary = i as Dictionary
+		allMapsPath.set(
+			dict["id"] as GameManager.maps, dict["path"])
+		allMapsBool.set(
+			dict["id"] as GameManager.maps, dict["mirrored"])
+		allMapsTexture.set(
+			dict["id"] as GameManager.maps, dict["texture"])
+		allMapsDescription.set(
+			dict["id"] as GameManager.maps, dict["description"])
+		allMapsName.set(
+			dict["id"] as GameManager.maps, dict["name"])
+		allMapsXPos.set(
+			dict["id"] as GameManager.maps, dict["xPos"])
+	
+	print(allMapsTexture)
+	if allMapsPath.keys() == [] or allMapsBool.keys() == []:
+		push_error("The Dictionaries are empty")
 	
 	file.close()
