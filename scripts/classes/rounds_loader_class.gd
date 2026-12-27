@@ -7,39 +7,59 @@ var counter: Dictionary[GameManager.yarns, int]
 	## Dictionary{int, Array[Dictionary{String, float}]}
 const JSON_PATH: String = "res://json/round_list.json"
 
+var main: Node2D
 ## round handler
 var roundNr: int = 0
 var path: Array[Path2D]
 
 func handle_round_yarns() -> void:
+	if !allRounds.has(roundNr):
+		return
 	var info: Array = allRounds[roundNr]
 	for i : Dictionary in info:
+		print(i)
 		var t: Timer = Timer.new()
-		t.wait_time = i["time"]
-		t.timeout.connect(on_timeout.bind(i ,t))
-		self.add_child(t)
+		if i["time"] <= 0:
+			on_timeout(i, t)
+		else:
+			t.wait_time = i["time"]
+			t.timeout.connect(on_timeout.bind(i ,t))
+			main.add_child(t)
 
 func on_timeout(dict: Dictionary, t: Timer) -> void:
-	var y: Yarn = GameManager.yarnDict[dict["yarn"]].instantiate()
+	var y: Yarn = GameManager.yarnDict[dict["yarn"]]
 	for p in path:
-		p.add_child(y)
+		var copy: Yarn = y.duplicate()
+		p.add_child(copy)
 	
 	t.call_deferred("queue_free")
 	
 	var st: Timer = Timer.new()
 	st.timeout.connect(on_spacing_timeout.bind(dict, st))
 	st.wait_time = dict["spacing"]
+	main.add_child(st)
 	st.start()
 	
 	counter.set(dict["yarn"] as GameManager.yarns,
 		dict["count"])
 
 func on_spacing_timeout(dict: Dictionary, st: Timer) -> void:
-	var y: Yarn = GameManager.yarnDict[dict["yarn"]].instantiate()
+	var y: Yarn = GameManager.yarnDict[dict["yarn"]]
+	for p in path:
+		var copy: Yarn = y.duplicate()
+		p.add_child(copy)
 	counter[y.type] -= 1
 	
-	if counter[y.type] >= 0:
+	if counter[y.type] <= 0:
 		st.call_deferred("queue_free")
+		end_of_round()
+
+func end_of_round() -> void:
+	roundNr += 1
+	handle_round_yarns()
+
+func set_main(n: Node2D) -> void:
+	main = n
 
 func load_rounds() -> void:
 	if !FileAccess.file_exists(JSON_PATH):
@@ -54,3 +74,6 @@ func load_rounds() -> void:
 		allRounds.set(dict["round"] as int, dict["data"])
 
 	file.close()
+
+func _process(delta: float) -> void:
+	print(roundNr)

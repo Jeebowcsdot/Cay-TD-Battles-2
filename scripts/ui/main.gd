@@ -8,6 +8,7 @@ func _ready() -> void:
 	yl.load_yarns()
 	
 	var rl: roundsLoader = roundsLoader.new()
+	rl.set_main(self)
 	rl.load_rounds()
 	
 	var leftMap: Maps
@@ -30,5 +31,12 @@ func _ready() -> void:
 		playerSide = $Map
 		$Map.isPlayerSide = true
 	else:
-		playerSide = $"@Node2D@9"
-		$"@Node2D@9".isPlayerSide = true
+		playerSide = $"@Node2D@72"
+		$"@Node2D@72".isPlayerSide = true
+	
+	rl.path = [
+		leftMap.get_node("Path2D"),
+		rightMap.get_node("Path2D")
+	]
+	rl.roundNr += 1
+	rl.handle_round_yarns()
