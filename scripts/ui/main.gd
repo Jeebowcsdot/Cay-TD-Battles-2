@@ -4,6 +4,9 @@ var onLeftSide: bool = true
 var playerSide: Node2D
 
 func _ready() -> void:
+	var yl: YarnLoader = YarnLoader.new()
+	yl.load_yarns()
+	
 	var rl: roundsLoader = roundsLoader.new()
 	rl.load_rounds()
 	

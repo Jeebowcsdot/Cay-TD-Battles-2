@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dj4t8aogpaocl"
-path="res://.godot/imported/DdtYarn.png-75cbfc6e948275a8067b49f7f2ae9286.ctex"
+path="res://.godot/imported/ddtYarn.png-cd7b3f05d3409c2bd79990c34747f050.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/yarns/DdtYarn.png"
-dest_files=["res://.godot/imported/DdtYarn.png-75cbfc6e948275a8067b49f7f2ae9286.ctex"]
+source_file="res://sprites/yarns/ddtYarn.png"
+dest_files=["res://.godot/imported/ddtYarn.png-cd7b3f05d3409c2bd79990c34747f050.ctex"]
 
 [params]
 

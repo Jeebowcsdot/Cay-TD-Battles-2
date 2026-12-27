@@ -13,9 +13,9 @@ func _physics_process(_delta: float) -> void:
 	velocity = speed * direction
 	move_and_slide()
 
-func damage_bloon(bl: Array[Bloon]) -> void:
+func damage_yarn(yarn: Array[Yarn]) -> void:
 	var p = pierce
-	for b in bl:
+	for y in yarn:
 		if p >= 0:
-			b.hp -= damage
+			y.hp -= damage
 			p -= 1

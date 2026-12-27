@@ -1,19 +1,20 @@
 [gd_scene format=3 uid="uid://bptwwspgeyis2"]
 
-[ext_resource type="Script" uid="uid://d0ya0xi8gy1f5" path="res://scripts/classes/bloon_class.gd" id="1_emhme"]
+[ext_resource type="Script" uid="uid://d0ya0xi8gy1f5" path="res://scripts/classes/yarn_class.gd" id="1_emhme"]
 [ext_resource type="Texture2D" uid="uid://c1d7kepf5k5vv" path="res://icon.svg" id="2_cmarq"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_emhme"]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_315ht"]
 size = Vector2(120, 120)
 
-[node name="TestBloon" type="PathFollow2D" unique_id=646082030 groups=["Bloons"]]
+[node name="TestBloon" type="PathFollow2D" unique_id=646082030 groups=["Yarns"]]
 script = ExtResource("1_emhme")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1216019030]
 
 [node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=1846611162]
-modulate = Color(0, 0.7019608, 0.654902, 1)
 texture = ExtResource("2_cmarq")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1411194160]
-shape = SubResource("RectangleShape2D_emhme")
+self_modulate = Color(0, 1, 1, 1)
+rotation = -1.5707964
+shape = SubResource("RectangleShape2D_315ht")

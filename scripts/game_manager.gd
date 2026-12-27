@@ -9,17 +9,23 @@ enum yarns {
 	pink,		#4
 	white,		#5
 	black,		#6
-	zebra,		#7, I FORGOT THIS ONE
-	purple,		#8
+	purple,		#7
+	zebra,		#8, I FORGOT TO ADD THIS ONE
 	lead,		#9
 	rainbow,	#10
-	ceramic,	#11
-	moab,		#12
-	bfb,		#13
-	zomg,		#14
-	ddt,		#15
-	bad			#16
+	ceramic_0,	#11
+	ceramic_1,	#12
+	ceramic_2,	#13
+	ceramic_3,	#14
+	ceramic_4,	#15
+	moab,		#16
+	bfb,		#17
+	zomg,		#18
+	ddt,		#19
+	bad			#20
 }
+
+var yarnDict: Dictionary[GameManager.yarns, Yarn]
 
 #endregion
 

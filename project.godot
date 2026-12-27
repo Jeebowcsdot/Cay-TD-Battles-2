@@ -36,8 +36,8 @@ enabled=PackedStringArray("res://addons/godot_super-wakatime/plugin.cfg")
 
 [global_group]
 
-Bloons=""
 Projectile=""
+Yarns=""
 
 [input]
 
