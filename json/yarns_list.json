@@ -1,0 +1,261 @@
+{
+    "yarns": [
+        {
+            "id": 0,
+            "speed": 1,
+            "hp": 1,
+            "texture": "res://sprites/yarns/redYarn.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": { }
+        },
+        {
+            "id": 1,
+            "speed": 1.4,
+            "hp": 1,
+            "texture": "res://sprites/yarns/blueYarn.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "0": 1
+            }
+        },
+        {
+            "id": 2,
+            "speed": 1.8,
+            "hp": 1,
+            "texture": "res://sprites/yarns/greenYarn.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "1": 1
+            }
+        },
+        {
+            "id": 3,
+            "speed": 3.2,
+            "hp": 1,
+            "texture": "res://sprites/yarns/yellowYarn.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "2": 1
+            }
+        },
+        {
+            "id": 4,
+            "speed": 3.5,
+            "hp": 1,
+            "texture": "res://sprites/yarns/pinkYarn.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "3": 1
+            }
+        },
+        {
+            "id": 5,
+            "speed": 2.8,
+            "hp": 1,
+            "texture": "res://sprites/yarns/whiteYarn.png",
+            "collisionRadius": 375.0,
+            "collisionHeight": 750.0,
+            "collisionPosition": [-13.0, 17.0],
+            "children": {
+                "4": 1
+            }
+        },
+        {
+            "id": 6,
+            "speed": 2.7,
+            "hp": 1,
+            "texture": "res://sprites/yarns/blackYarn.png",
+            "collisionRadius": 375.0,
+            "collisionHeight": 750.0,
+            "collisionPosition": [-13.0, 17.0],
+            "children": {
+                "4": 1
+            }
+        },
+        {
+            "id": 7,
+            "speed": 3.5,
+            "hp": 1,
+            "texture": "res://sprites/yarns/purpleYarn.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "4": 1
+            }
+        },
+        {
+            "id": 8,
+            "speed": 3.2,
+            "hp": 1,
+            "texture": "res://icon.svg",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "5": 1,
+                "6": 1
+            }
+        },
+        {
+            "id": 9,
+            "speed": 2.0,
+            "hp": 1,
+            "texture": "res://sprites/yarns/leadYarn.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "6": 1
+            }
+        },
+        {
+            "id": 10,
+            "speed": 3.1,
+            "hp": 1,
+            "texture": "res://sprites/yarns/rainbowYarn.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "8": 2
+            }
+        },
+        {
+            "id": 11,
+            "speed": 3.3,
+            "hp": 5,
+            "texture": "res://sprites/yarns/ceramicYarn.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "12": 1
+            }
+        },
+        {
+            "id": 12,
+            "speed": 3.3,
+            "hp": 5,
+            "texture": "res://sprites/yarns/ceramicYarn1.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "13": 1
+            }
+        },
+        {
+            "id": 13,
+            "speed": 3.3,
+            "hp": 5,
+            "texture": "res://sprites/yarns/ceramicYarn2.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "14": 1
+            }
+        },
+                {
+            "id": 14,
+            "speed": 3.3,
+            "hp": 5,
+            "texture": "res://sprites/yarns/ceramicYarn3.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "15": 1
+            }
+        },
+                {
+            "id": 15,
+            "speed": 3.3,
+            "hp": 5,
+            "texture": "res://sprites/yarns/ceramicYarn4.png",
+            "collisionRadius": 561.0,
+            "collisionHeight": 1122.0,
+            "collisionPosition": [-20.0, 15.0],
+            "children": {
+                "10": 1
+            }
+        },
+        {
+            "id": 16,
+            "speed": 3.0,
+            "hp": 80,
+            "texture": "res://sprites/yarns/moabYarn.png",
+            "collisionRadius": 985.0,
+            "collisionHeight": 3656.0,
+            "collisionPosition": [23.0, 21.0],
+            "scale": [2.5, 2.5],
+            "children": {
+                "11": 4
+            }
+        },
+        {
+            "id": 17,
+            "speed": 2.8,
+            "hp": 150,
+            "texture": "res://sprites/yarns/bfbYarn.png",
+            "collisionRadius": 1090.0,
+            "collisionHeight": 3975.0,
+            "collisionPosition": [23.0, 21.0],
+            "scale": [2.7, 2.7],
+            "children": {
+                "16": 2
+            }
+        },
+        {
+            "id": 18,
+            "speed": 2.5,
+            "hp": 300,
+            "texture": "res://sprites/yarns/zomgYarn.png",
+            "collisionRadius": 1240.0,
+            "collisionHeight": 4364.0,
+            "collisionPosition": [23.0, 21.0],
+            "scale": [2.9, 2.9],
+            "children": {
+                "17": 2
+            }
+        },
+        {
+            "id": 19,
+            "speed": 5.5,
+            "hp": 70,
+            "texture": "res://sprites/yarns/ddtYarn.png",
+            "collisionRadius": 770.0,
+            "collisionHeight": 3140.0,
+            "collisionPosition": [-4.0, 53.0],
+            "scale": [2.5, 2.5],
+            "children": {
+                "11": 4
+            }
+        },
+        {
+            "id": 20,
+            "speed": 1.2,
+            "hp": 900,
+            "texture": "res://sprites/yarns/badYarn.png",
+            "collisionRadius": 1485.0,
+            "collisionHeight": 5490.0,
+            "collisionPosition": [41.0, 8.0],
+            "scale": [3.5, 3.5],
+            "children": {
+                "19": 2,
+                "18": 2
+            }
+        }
+    ]
+}

@@ -21,7 +21,7 @@ func _ready() -> void:
 	## Spawn Exit Area
 	var a_e: Area2D = Area2D.new()
 	a_e.position = exitAreaPos
-	a_e.area_entered.connect(on_exit_bloon_entered)
+	a_e.area_entered.connect(on_exit_yarn_entered)
 	add_child(a_e)
 	
 	var cs_e: CollisionShape2D = CollisionShape2D.new()
@@ -73,12 +73,12 @@ func flip_map() -> void:
 		n.position.x += mapTexture.get_size().x
 	
 
-func on_exit_bloon_entered(area: Area2D) -> void:
-	if area.get_parent().is_in_group("Bloons") and isPlayerSide:
-		var b : Bloon = area.get_parent()
+func on_exit_yarn_entered(area: Area2D) -> void:
+	if area.get_parent().is_in_group("Yarns") and isPlayerSide:
+		var y : Yarn = area.get_parent()
 		print("entered")
-		hp -= b.damage
-		b.call_deferred("queue_free")
+		hp -= y.maxHp
+		y.call_deferred("queue_free")
 
 func on_mouse_hovered() -> void:
 	if !isPlayerSide:

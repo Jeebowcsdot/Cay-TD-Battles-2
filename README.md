@@ -14,7 +14,7 @@ on another Operating System, you have to open it using the source code in Godot 
 
 ## How to open the game in Godot Engine 4?
 1. Download the [latest Godot release](https://godotengine.org/download/linux/) (the link is
-for Linux) and the [game's source code](https://github.com/Jeebowcsdot/Cay-TD-Battles-2/releases/tag/v0.0.1).  
+for Linux) and the [game's source code](https://github.com/Jeebowcsdot/Cay-TD-Battles-2/releases/tag/v0.0.2).  
 2. Extract the game's source code on your computer  
 3. Open Godot Engine 4  
 4. Press "Import" (top left corner, next to "Create")  

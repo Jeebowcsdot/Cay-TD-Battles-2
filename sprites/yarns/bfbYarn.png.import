@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bvj5hmki2nu3c"
-path="res://.godot/imported/BadYarn.png-61f8fb52f7afa1a89dc8aaa5c8e695d6.ctex"
+uid="uid://mafjaki5f0rl"
+path="res://.godot/imported/bfbYarn.png-4f32ae49a7b1a661896b3625ab76bbbd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/yarns/BadYarn.png"
-dest_files=["res://.godot/imported/BadYarn.png-61f8fb52f7afa1a89dc8aaa5c8e695d6.ctex"]
+source_file="res://sprites/yarns/bfbYarn.png"
+dest_files=["res://.godot/imported/bfbYarn.png-4f32ae49a7b1a661896b3625ab76bbbd.ctex"]
 
 [params]
 

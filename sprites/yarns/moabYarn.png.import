@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bq2wj5mxfnuw1"
-path="res://.godot/imported/ZomgYarn.png-e754011339a4ba24b186e714b5d404b2.ctex"
+uid="uid://c0w52aohjh88d"
+path="res://.godot/imported/moabYarn.png-131e6fc6a66e305f1d6a59011f9e6522.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://sprites/yarns/ZomgYarn.png"
-dest_files=["res://.godot/imported/ZomgYarn.png-e754011339a4ba24b186e714b5d404b2.ctex"]
+source_file="res://sprites/yarns/moabYarn.png"
+dest_files=["res://.godot/imported/moabYarn.png-131e6fc6a66e305f1d6a59011f9e6522.ctex"]
 
 [params]
 
