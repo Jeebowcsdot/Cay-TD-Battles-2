@@ -8,16 +8,16 @@ var counter: Dictionary[GameManager.yarns, int]
 const JSON_PATH: String = "res://json/round_list.json"
 
 var main: Node2D
+var roundDisplay: RoundDisplay
 ## round handler
-var roundNr: int = 0
+#var roundNr: int = 0
 var path: Array[Path2D]
 
 func handle_round_yarns() -> void:
-	if !allRounds.has(roundNr):
+	if !allRounds.has(GameManager.roundNr):
 		return
-	var info: Array = allRounds[roundNr]
+	var info: Array = allRounds[GameManager.roundNr]
 	for i : Dictionary in info:
-		print(i)
 		var t: Timer = Timer.new()
 		if i["time"] <= 0:
 			on_timeout(i, t)
@@ -55,11 +55,13 @@ func on_spacing_timeout(dict: Dictionary, st: Timer) -> void:
 		end_of_round()
 
 func end_of_round() -> void:
-	roundNr += 1
+	GameManager.roundNr += 1
+	roundDisplay.show_new_round()
 	handle_round_yarns()
 
-func set_main(n: Node2D) -> void:
+func set_main(n: Node2D, rd: RoundDisplay) -> void:
 	main = n
+	roundDisplay = rd
 
 func load_rounds() -> void:
 	if !FileAccess.file_exists(JSON_PATH):
@@ -74,6 +76,3 @@ func load_rounds() -> void:
 		allRounds.set(dict["round"] as int, dict["data"])
 
 	file.close()
-
-func _process(delta: float) -> void:
-	print(roundNr)

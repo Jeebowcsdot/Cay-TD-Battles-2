@@ -30,7 +30,6 @@ func assign_variables(dict: Dictionary) -> void:
 	texture = load(dict["texture"])
 	collisionRadius = dict["collisionRadius"]
 	collisionHeight = dict["collisionHeight"]
-	print(collisionPosition)
 	collisionPosition = Vector2(dict["collisionPosition"][0],
 	 dict["collisionPosition"][1])
 
@@ -40,7 +39,6 @@ func assign_variables(dict: Dictionary) -> void:
 	else:
 		scalar = Vector2.ONE
 	
-	print(dict["children"])
 	for i in dict["children"].keys():
 		children.set(i as GameManager.yarns,
 		dict["children"][i] as int)

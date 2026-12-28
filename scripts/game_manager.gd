@@ -29,6 +29,10 @@ var yarnDict: Dictionary[GameManager.yarns, Yarn]
 
 #endregion
 
+#region Rounds
+var roundNr: int = 0
+#endregion
+
 #region Maps
 
 enum maps {
