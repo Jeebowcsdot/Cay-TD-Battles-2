@@ -11,3 +11,6 @@ func _ready() -> void:
 		
 		$PlayerName.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
 		$HpCount.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+
+func reduce_hp(amount: int) -> void:
+	

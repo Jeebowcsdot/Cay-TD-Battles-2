@@ -4,13 +4,16 @@ uniform float edgeCutoff: hint_range(0.0, 0.71) = 0.67;
 uniform float s: hint_range(0.0, 1.0) = 0.1;
 const vec2 M = vec2(0.5, 0.5);
 uniform float c: hint_range(1.0, 20.0) = 13.75;
+uniform bool colorTransition;
 
 bool isDiscarded(float a, float b) {
 	return (pow(c * a, 2.0) + pow(b, 2.0)) > pow(s, 2.0);
 }
 
 void fragment() {
-	COLOR = vec4(UV.x, 1.0 - UV.x, 0, 1);
+	if (colorTransition) {
+		COLOR = vec4(UV.x, 1.0 - UV.x, 0, 1);
+	}
 	
 	float sx = s / c;
 	float sy = s; 
