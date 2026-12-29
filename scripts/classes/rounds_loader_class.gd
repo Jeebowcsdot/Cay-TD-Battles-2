@@ -9,15 +9,20 @@ const JSON_PATH: String = "res://json/round_list.json"
 
 var main: Node2D
 var roundDisplay: RoundDisplay
+
 ## round handler
-#var roundNr: int = 0
 var path: Array[Path2D]
+var lastSet: Dictionary
+const endTime: float = 8.0 
 
 func handle_round_yarns() -> void:
 	if !allRounds.has(GameManager.roundNr):
 		return
+	
 	var info: Array = allRounds[GameManager.roundNr]
 	for i : Dictionary in info:
+		if i == info.back():
+			lastSet = i
 		var t: Timer = Timer.new()
 		if i["time"] <= 0:
 			on_timeout(i, t)
@@ -25,6 +30,7 @@ func handle_round_yarns() -> void:
 			t.wait_time = i["time"]
 			t.timeout.connect(on_timeout.bind(i ,t))
 			main.add_child(t)
+			t.start()
 
 func on_timeout(dict: Dictionary, t: Timer) -> void:
 	var y: Yarn = GameManager.yarnDict[dict["yarn"]]
@@ -52,9 +58,12 @@ func on_spacing_timeout(dict: Dictionary, st: Timer) -> void:
 	
 	if counter[y.type] <= 0:
 		st.call_deferred("queue_free")
-		end_of_round()
+		if dict == lastSet:
+			end_of_round()
 
 func end_of_round() -> void:
+	var t: Timer = Timer.new()
+	
 	GameManager.roundNr += 1
 	roundDisplay.show_new_round()
 	handle_round_yarns()

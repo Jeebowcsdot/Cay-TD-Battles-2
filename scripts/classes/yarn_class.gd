@@ -4,7 +4,7 @@ class_name Yarn extends PathFollow2D
 var type: GameManager.yarns
 var maxHp: int = 1
 var hp: int = 1
-const speedRedYarn: float = 10.0
+const speedRedYarn: float = 3.5
 var speed: float = 1.0 
 	## = How many red bloons its speed is equivalent to
 

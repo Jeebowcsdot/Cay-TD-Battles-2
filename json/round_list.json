@@ -7,7 +7,7 @@
 				"yarn": 0,
 				"count": 35,
 				"time": 0,
-				"spacing": 0.4
+				"spacing": 0.8
 			}
 		]
 	},
@@ -16,15 +16,21 @@
 		"data": [
 			{
 				"yarn": 0,
-				"count": 35,
+				"count": 25,
 				"time": 0,
-				"spacing": 0.4
+				"spacing": 0.8
 			},
 			{
 				"yarn": 1,
 				"count": 18,
 				"time": 9.6,
-				"spacing": 0.25
+				"spacing": 0.3
+			},
+			{
+				"yarn": 0,
+				"count": 10,
+				"time": 22,
+				"spacing": 0.5
 			}
 		]
 	}

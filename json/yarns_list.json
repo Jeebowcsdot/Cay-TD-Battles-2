@@ -194,7 +194,7 @@
         {
             "id": 16,
             "speed": 3.0,
-            "hp": 80,
+            "hp": 200,
             "texture": "res://sprites/yarns/moabYarn.png",
             "collisionRadius": 985.0,
             "collisionHeight": 3656.0,
@@ -207,33 +207,33 @@
         {
             "id": 17,
             "speed": 2.8,
-            "hp": 150,
+            "hp": 700,
             "texture": "res://sprites/yarns/bfbYarn.png",
             "collisionRadius": 1090.0,
             "collisionHeight": 3975.0,
             "collisionPosition": [23.0, 21.0],
             "scale": [2.7, 2.7],
             "children": {
-                "16": 2
+                "16": 4
             }
         },
         {
             "id": 18,
             "speed": 2.5,
-            "hp": 300,
+            "hp": 4000,
             "texture": "res://sprites/yarns/zomgYarn.png",
             "collisionRadius": 1240.0,
             "collisionHeight": 4364.0,
             "collisionPosition": [23.0, 21.0],
             "scale": [2.9, 2.9],
             "children": {
-                "17": 2
+                "17": 4
             }
         },
         {
             "id": 19,
             "speed": 5.5,
-            "hp": 70,
+            "hp": 480,
             "texture": "res://sprites/yarns/ddtYarn.png",
             "collisionRadius": 770.0,
             "collisionHeight": 3140.0,
@@ -246,7 +246,7 @@
         {
             "id": 20,
             "speed": 1.2,
-            "hp": 900,
+            "hp": 28000,
             "texture": "res://sprites/yarns/badYarn.png",
             "collisionRadius": 1485.0,
             "collisionHeight": 5490.0,
