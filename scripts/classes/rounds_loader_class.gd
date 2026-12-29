@@ -63,7 +63,13 @@ func on_spacing_timeout(dict: Dictionary, st: Timer) -> void:
 
 func end_of_round() -> void:
 	var t: Timer = Timer.new()
-	
+	t.wait_time = endTime
+	main.add_child(t)
+	t.timeout.connect(on_end_of_round_timeout.bind(t))
+	t.start()
+
+func on_end_of_round_timeout(t: Timer) -> void:
+	t.queue_free()
 	GameManager.roundNr += 1
 	roundDisplay.show_new_round()
 	handle_round_yarns()
