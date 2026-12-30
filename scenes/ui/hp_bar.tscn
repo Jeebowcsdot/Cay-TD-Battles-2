@@ -10,7 +10,7 @@ code = "shader_type canvas_item;
 uniform float edgeCutoff: hint_range(0.0, 0.71) = 0.67;
 uniform float s: hint_range(0.0, 1.0) = 0.1;
 const vec2 M = vec2(0.5, 0.5);
-uniform float c: hint_range(1.0, 20.0) = 13.75;
+uniform float c: hint_range(0.0, 20.0) = 13.75;
 uniform bool colorTransition;
 
 bool isDiscarded(float a, float b) {
@@ -67,43 +67,45 @@ anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 script = ExtResource("1_sxha3")
-isOnLeftSide = null
 
 [node name="ShaderRect" type="ColorRect" parent="." unique_id=2023634870]
 material = SubResource("ShaderMaterial_jyhfs")
 layout_mode = 0
 offset_right = 550.0
 offset_bottom = 40.0
+scale = Vector2(4, 4)
 color = Color(7.6407565e-07, 0.32611147, 0.06568678, 1)
 
 [node name="SubtractionRect" type="ColorRect" parent="." unique_id=103381397]
 material = SubResource("ShaderMaterial_wupjp")
 layout_mode = 0
-offset_right = 155.0
 offset_bottom = 40.0
+scale = Vector2(4, 4)
 color = Color(0.3372549, 0.14509805, 0.101960786, 1)
 
 [node name="PlayerName" type="Label" parent="." unique_id=803313544]
 layout_mode = 0
-offset_left = 5.0
-offset_right = 545.0
-offset_bottom = 40.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 2180.0
+offset_bottom = 171.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 5
+theme_override_constants/outline_size = 25
 theme_override_fonts/font = ExtResource("3_vtg2q")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 150
 text = "Player Name"
 horizontal_alignment = 2
 vertical_alignment = 2
 
 [node name="HpCount" type="Label" parent="." unique_id=642792711]
 layout_mode = 0
-offset_left = 5.0
-offset_right = 545.0
-offset_bottom = 40.0
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 2180.0
+offset_bottom = 170.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
-theme_override_constants/outline_size = 5
+theme_override_constants/outline_size = 25
 theme_override_fonts/font = ExtResource("3_vtg2q")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 150
 text = "150"
 vertical_alignment = 2

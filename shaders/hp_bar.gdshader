@@ -3,7 +3,7 @@ shader_type canvas_item;
 uniform float edgeCutoff: hint_range(0.0, 0.71) = 0.67;
 uniform float s: hint_range(0.0, 1.0) = 0.1;
 const vec2 M = vec2(0.5, 0.5);
-uniform float c: hint_range(1.0, 20.0) = 13.75;
+uniform float c: hint_range(0.0, 20.0) = 13.75;
 uniform bool colorTransition;
 
 bool isDiscarded(float a, float b) {

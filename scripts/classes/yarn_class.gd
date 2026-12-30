@@ -19,8 +19,18 @@ var children: Dictionary[GameManager.yarns, int]
 
 var variablesSet: bool = false
 
+## HP Reduction
+#var hpBar: HpBar
+var isLeftSide: bool = false
+@onready var parent: MapPath = self.get_parent()
+
 func _ready() -> void:
 	loop = false
+	
+	if parent.isLeftSide:
+		isLeftSide = true
+	else:
+		isLeftSide = false
 
 func assign_variables(dict: Dictionary) -> void:
 	type = dict["id"] as GameManager.yarns
@@ -70,10 +80,17 @@ func create_yarn() -> void:
 
 func _physics_process(_delta: float) -> void:
 	progress_path()
+	if progress_ratio == 1.0:
+		on_path_finished()
 
 func progress_path() -> void:
 	self.progress += speed * speedRedYarn;
 
-func _on_yarn_body_entered(body: Projectile) -> void:
-	if body.is_in_group("Projectile"):
-		self.hp -= body.damage
+func on_path_finished() -> void:
+	self.call_deferred("queue_free")
+	
+	var hpBar: HpBar
+	for bar in GameManager.hpBars:
+		if (bar.isOnLeftSide and self.isLeftSide) or (!bar.isOnLeftSide and !self.isLeftSide) :
+			hpBar = bar
+	hpBar.reduce_hp(maxHp)

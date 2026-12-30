@@ -32,12 +32,12 @@ offset_left = 2618.0
 offset_top = 27.4
 offset_right = 2658.0
 offset_bottom = 67.399956
-scale = Vector2(2.13, 2.13)
+scale = Vector2(0.5, 0.5)
 
 [node name="HpBar2" parent="." unique_id=773496307 instance=ExtResource("1_iklly")]
 offset_left = 50.5
 offset_top = 27.4
 offset_right = 90.5
 offset_bottom = 67.399956
-scale = Vector2(2.13, 2.13)
+scale = Vector2(0.5, 0.5)
 isOnLeftSide = true

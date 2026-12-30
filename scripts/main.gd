@@ -28,11 +28,17 @@ func _ready() -> void:
 	onLeftSide = GameManager.isOnLeftSide
 	
 	if onLeftSide:
-		playerSide = $Map
-		$Map.isPlayerSide = true
+		playerSide = leftMap
+		leftMap.isPlayerSide = true
 	else:
-		playerSide = $"@Node2D@72"
-		$"@Node2D@72".isPlayerSide = true
+		playerSide = rightMap
+		rightMap.isPlayerSide = true
+	
+	leftMap.isLeftSide = true
+	rightMap.isLeftSide = false
+	
+	leftMap.get_node("Path2D").assign_side()
+	rightMap.get_node("Path2D").assign_side()
 	
 	rl.path = [
 		leftMap.get_node("Path2D"),

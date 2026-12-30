@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://bivfdhgoymqcl" path="res://sprites/maps/bg_godot_factory_map.png" id="2_udj04"]
 [ext_resource type="Texture2D" uid="uid://b24plhlrjfari" path="res://sprites/maps/mg_godot_factory_map.png" id="3_5bqxb"]
 [ext_resource type="Texture2D" uid="uid://bkhdf8fnkvvby" path="res://sprites/maps/al_godot_factory_map.png" id="4_cah14"]
+[ext_resource type="Script" uid="uid://epmn0arnpqou" path="res://scripts/classes/path_2d_class.gd" id="5_s24wv"]
 [ext_resource type="Texture2D" uid="uid://23qgu4s0vi7t" path="res://sprites/maps/fg_godot_factory_map.png" id="6_ipirh"]
 [ext_resource type="Texture2D" uid="uid://dllyvk2cupnlp" path="res://sprites/maps/li_godot_factory_map.png" id="7_ixnfa"]
 
@@ -56,6 +57,7 @@ shape = SubResource("CircleShape2D_njpm3")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=605858791]
 curve = SubResource("Curve2D_lrodc")
+script = ExtResource("5_s24wv")
 
 [node name="FgFactory" type="Sprite2D" parent="." unique_id=1880887030]
 position = Vector2(850, 1080)

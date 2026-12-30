@@ -45,3 +45,7 @@ var selectedMap: maps
 var isOnLeftSide: bool
 
 #endregion
+
+#region UI Elements
+var hpBars: Array[HpBar]
+#endregion
