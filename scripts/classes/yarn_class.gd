@@ -2,7 +2,7 @@ class_name Yarn extends PathFollow2D
 
 ## Data from JSON
 var type: GameManager.yarns
-var maxHp: int = 1
+var damage: int = 1
 var hp: int = 1
 const speedRedYarn: float = 3.5
 var speed: float = 1.0 
@@ -35,8 +35,8 @@ func _ready() -> void:
 func assign_variables(dict: Dictionary) -> void:
 	type = dict["id"] as GameManager.yarns
 	speed = dict["speed"]
-	maxHp = dict["hp"]
-	hp = maxHp
+	hp = dict["hp"]
+	damage = dict["damage"]
 	texture = load(dict["texture"])
 	collisionRadius = dict["collisionRadius"]
 	collisionHeight = dict["collisionHeight"]
@@ -93,4 +93,4 @@ func on_path_finished() -> void:
 	for bar in GameManager.hpBars:
 		if (bar.isOnLeftSide and self.isLeftSide) or (!bar.isOnLeftSide and !self.isLeftSide) :
 			hpBar = bar
-	hpBar.reduce_hp(maxHp)
+	hpBar.reduce_hp(damage)
