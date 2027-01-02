@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://c6q8hqjoxncs7"]
+
+[ext_resource type="Script" uid="uid://8ausgh3dbvig" path="res://scripts/ui/round_display_ui.gd" id="1_k0ker"]
+[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="2_ooa22"]
+
+[node name="RoundDisplayUI" type="CanvasLayer" unique_id=735383424]
+
+[node name="Control" type="Control" parent="." unique_id=1331671025]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_k0ker")
+radius = 300.0
+circleColor = Color(0.7019608, 0.22352941, 0.09019608, 1)
+lineColor = Color(0.6527219, 0.115103625, 0.03010049, 1)
+
+[node name="Label" type="Label" parent="Control" unique_id=1309698188]
+layout_mode = 0
+offset_left = 1370.0
+offset_top = 803.0
+offset_right = 2471.0
+offset_bottom = 1508.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 50
+theme_override_fonts/font = ExtResource("2_ooa22")
+theme_override_font_sizes/font_size = 250
+text = "ROUND
+1"
+horizontal_alignment = 1
+vertical_alignment = 1

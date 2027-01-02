@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cay74c3qq58jt" path="res://scripts/maps/glade_test_map.gd" id="1_o3n0h"]
 [ext_resource type="Texture2D" uid="uid://jtc48l7v3bc5" path="res://sprites/maps/Glade.png" id="2_38prr"]
-[ext_resource type="PackedScene" uid="uid://bptwwspgeyis2" path="res://scenes/bloon.tscn" id="3_a3b3n"]
+[ext_resource type="Script" uid="uid://epmn0arnpqou" path="res://scripts/classes/path_2d_class.gd" id="3_o3n0h"]
 
 [sub_resource type="Curve2D" id="Curve2D_fn2sa"]
 _data = {
@@ -21,7 +21,4 @@ texture = ExtResource("2_38prr")
 
 [node name="Path2D" type="Path2D" parent="." unique_id=880839792]
 curve = SubResource("Curve2D_fn2sa")
-
-[node name="TestBloon" parent="Path2D" unique_id=646082030 instance=ExtResource("3_a3b3n")]
-position = Vector2(1788, 307)
-rotation = -2.807497
+script = ExtResource("3_o3n0h")

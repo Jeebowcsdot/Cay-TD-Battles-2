@@ -7,6 +7,7 @@ var textureFactor: Vector2 = Vector2.ONE # SET
 var mapFactor: Vector2 = Vector2.ONE # SET
 var mapEnum: GameManager.maps # SET
 var isPlayerSide: bool = false
+var isLeftSide: bool = false
 
 # Stats
 var hp: int = 150
@@ -18,17 +19,6 @@ var NodesToMirror: Array[Node2D] # SET
 var ForbiddenControl: Control
 
 func _ready() -> void:
-	## Spawn Exit Area
-	var a_e: Area2D = Area2D.new()
-	a_e.position = exitAreaPos
-	a_e.area_entered.connect(on_exit_yarn_entered)
-	add_child(a_e)
-	
-	var cs_e: CollisionShape2D = CollisionShape2D.new()
-	cs_e.shape = RectangleShape2D.new()
-	cs_e.shape.size = exitAreaSize
-	a_e.add_child(cs_e)
-	
 	## Spawn Forbidden Indicator
 	var c: Control = Control.new()
 	ForbiddenControl = c
@@ -71,14 +61,6 @@ func flip_map() -> void:
 	for n in NodesToMirror:
 		n.scale = Vector2(- abs(n.scale.x), n.scale.y)
 		n.position.x += mapTexture.get_size().x
-	
-
-func on_exit_yarn_entered(area: Area2D) -> void:
-	if area.get_parent().is_in_group("Yarns") and isPlayerSide:
-		var y : Yarn = area.get_parent()
-		print("entered")
-		hp -= y.maxHp
-		y.call_deferred("queue_free")
 
 func on_mouse_hovered() -> void:
 	if !isPlayerSide:

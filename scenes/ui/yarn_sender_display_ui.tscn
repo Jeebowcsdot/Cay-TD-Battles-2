@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://fy6ype30cjq"]
+
+[ext_resource type="PackedScene" uid="uid://f8tf83e6gnrb" path="res://scenes/ui/locked_yarn_sender_ui.tscn" id="1_nr4no"]
+[ext_resource type="Script" uid="uid://cfvh8nud43k7k" path="res://scripts/ui/yarn_sender_display_ui.gd" id="1_phmw0"]
+
+[node name="YarnSenderUI" type="Control" unique_id=203657144]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_phmw0")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=135304215]
+custom_minimum_size = Vector2(300, 360)
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="LVBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=1842303807]
+custom_minimum_size = Vector2(0, 360)
+layout_mode = 2
+
+[node name="LockedYarnSenderUI" parent="HBoxContainer/LVBoxContainer" unique_id=1260666865 instance=ExtResource("1_nr4no")]
+custom_minimum_size = Vector2(0, 360)
+layout_mode = 2
+
+[node name="LockedYarnSenderUI2" parent="HBoxContainer/LVBoxContainer" unique_id=392920002 instance=ExtResource("1_nr4no")]
+custom_minimum_size = Vector2(0, 360)
+layout_mode = 2
+
+[node name="LockedYarnSenderUI3" parent="HBoxContainer/LVBoxContainer" unique_id=1136895415 instance=ExtResource("1_nr4no")]
+layout_mode = 2
+
+[node name="LockedYarnSenderUI4" parent="HBoxContainer/LVBoxContainer" unique_id=735898040 instance=ExtResource("1_nr4no")]
+layout_mode = 2
+
+[node name="LockedYarnSenderUI5" parent="HBoxContainer/LVBoxContainer" unique_id=1223557225 instance=ExtResource("1_nr4no")]
+layout_mode = 2
+
+[node name="RVBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=1733838853]
+layout_mode = 2
+
+[node name="LockedYarnSenderUI" parent="HBoxContainer/RVBoxContainer" unique_id=475366490 instance=ExtResource("1_nr4no")]
+layout_mode = 2
+
+[node name="LockedYarnSenderUI2" parent="HBoxContainer/RVBoxContainer" unique_id=936546783 instance=ExtResource("1_nr4no")]
+layout_mode = 2
+
+[node name="LockedYarnSenderUI3" parent="HBoxContainer/RVBoxContainer" unique_id=1892654334 instance=ExtResource("1_nr4no")]
+layout_mode = 2
+
+[node name="LockedYarnSenderUI4" parent="HBoxContainer/RVBoxContainer" unique_id=193870526 instance=ExtResource("1_nr4no")]
+layout_mode = 2
+
+[node name="LockedYarnSenderUI5" parent="HBoxContainer/RVBoxContainer" unique_id=1028273652 instance=ExtResource("1_nr4no")]
+layout_mode = 2

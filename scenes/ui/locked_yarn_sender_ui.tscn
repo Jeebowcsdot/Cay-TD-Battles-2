@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://f8tf83e6gnrb"]
+
+[ext_resource type="Script" uid="uid://q7odmid8vla6" path="res://scripts/classes/yarn_sender_ui_class.gd" id="1_c4mg0"]
+[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="2_c0s1t"]
+
+[node name="LockedYarnSenderUI" type="Control" unique_id=1260666865]
+custom_minimum_size = Vector2(300, 360)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_c4mg0")
+initiate = false
+
+[node name="Button" type="Button" parent="." unique_id=934437558]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 360.0
+
+[node name="BgRect" type="ColorRect" parent="." unique_id=174167609]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 120.0
+scale = Vector2(3, 3)
+color = Color(1, 0.21960784, 0.09411765, 0.39215687)
+
+[node name="MgRect" type="ColorRect" parent="." unique_id=705749085]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 15.0
+offset_right = 105.0
+offset_bottom = 125.0
+scale = Vector2(3, 3)
+color = Color(0.5019608, 0.039215688, 0, 0.27450982)
+
+[node name="Label" type="Label" parent="." unique_id=1993353703]
+layout_mode = 0
+offset_left = 77.0
+offset_top = 95.915
+offset_right = 224.0
+offset_bottom = 346.915
+theme_override_colors/font_color = Color(0.8495599, 3.2969565e-06, 1.540184e-06, 1)
+theme_override_colors/font_outline_color = Color(0.5858467, 1.8049031e-06, 4.3317675e-07, 1)
+theme_override_constants/outline_size = 50
+theme_override_fonts/font = ExtResource("2_c0s1t")
+theme_override_font_sizes/font_size = 250
+text = "X"

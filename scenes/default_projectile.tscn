@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dxjhpad6m28pm"]
+
+[ext_resource type="Texture2D" uid="uid://c1d7kepf5k5vv" path="res://icon.svg" id="1_356k1"]
+[ext_resource type="Script" uid="uid://l5ywyula8yi" path="res://scripts/default_projectile.gd" id="1_ryak3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ryak3"]
+size = Vector2(64, 256)
+
+[node name="DefaultProjectile" type="Area2D" unique_id=473364299]
+script = ExtResource("1_ryak3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=314231659]
+scale = Vector2(0.5, 2)
+texture = ExtResource("1_356k1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2069301749]
+shape = SubResource("RectangleShape2D_ryak3")
+debug_color = Color(1, 0, 1, 0.41960785)

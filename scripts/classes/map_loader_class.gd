@@ -31,7 +31,6 @@ func load_maps() -> void:
 		allMapsXPos.set(
 			dict["id"] as GameManager.maps, dict["xPos"])
 	
-	print(allMapsTexture)
 	if allMapsPath.keys() == [] or allMapsBool.keys() == []:
 		push_error("The Dictionaries are empty")
 	

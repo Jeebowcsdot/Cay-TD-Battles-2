@@ -27,6 +27,13 @@ enum yarns {
 
 var yarnDict: Dictionary[GameManager.yarns, Yarn]
 
+var yarnSenderDict: Dictionary[int, YarnSender]
+	## Dictionary{Round, YarnSender}
+
+#endregion
+
+#region Rounds
+var roundNr: int = 0
 #endregion
 
 #region Maps
@@ -40,4 +47,8 @@ var ml: MapLoader
 var selectedMap: maps
 var isOnLeftSide: bool
 
+#endregion
+
+#region UI Elements
+var hpBars: Array[HpBar]
 #endregion

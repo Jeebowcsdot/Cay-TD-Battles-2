@@ -29,5 +29,4 @@ func on_option_picked(pressedLeftOption: bool) -> void:
 		return
 	
 	GameManager.isOnLeftSide = pressedLeftOption
-	print(GameManager.selectedMap)
 	get_tree().change_scene_to_file("res://scenes/main.tscn")

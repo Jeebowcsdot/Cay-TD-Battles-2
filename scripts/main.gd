@@ -8,7 +8,7 @@ func _ready() -> void:
 	yl.load_yarns()
 	
 	var rl: roundsLoader = roundsLoader.new()
-	rl.set_main(self)
+	rl.set_main(self, $RoundDisplayUI/Control, $BorderUI/YarnSenderUI)
 	rl.load_rounds()
 	
 	var leftMap: Maps
@@ -28,15 +28,25 @@ func _ready() -> void:
 	onLeftSide = GameManager.isOnLeftSide
 	
 	if onLeftSide:
-		playerSide = $Map
-		$Map.isPlayerSide = true
+		playerSide = leftMap
+		leftMap.isPlayerSide = true
 	else:
-		playerSide = $"@Node2D@72"
-		$"@Node2D@72".isPlayerSide = true
+		playerSide = rightMap
+		rightMap.isPlayerSide = true
+	
+	leftMap.isLeftSide = true
+	rightMap.isLeftSide = false
+	
+	leftMap.get_node("Path2D").assign_side()
+	rightMap.get_node("Path2D").assign_side()
 	
 	rl.path = [
 		leftMap.get_node("Path2D"),
 		rightMap.get_node("Path2D")
 	]
-	rl.roundNr += 1
+	GameManager.roundNr += 1
+	$RoundDisplayUI/Control.show_new_round()
 	rl.handle_round_yarns()
+	
+	var ysl: YarnSendLoader = YarnSendLoader.new()
+	ysl.load_yarn_sends(playerSide.get_node("Path2D"))

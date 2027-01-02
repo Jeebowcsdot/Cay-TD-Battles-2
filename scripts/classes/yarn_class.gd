@@ -2,9 +2,9 @@ class_name Yarn extends PathFollow2D
 
 ## Data from JSON
 var type: GameManager.yarns
-var maxHp: int = 1
+var damage: int = 1
 var hp: int = 1
-const speedRedYarn: float = 10.0
+const speedRedYarn: float = 3.5
 var speed: float = 1.0 
 	## = How many red bloons its speed is equivalent to
 
@@ -19,18 +19,28 @@ var children: Dictionary[GameManager.yarns, int]
 
 var variablesSet: bool = false
 
+var d: Dictionary
+
+## HP Reduction
+var isLeftSide: bool = false
+@onready var parent: MapPath = self.get_parent()
+
 func _ready() -> void:
 	loop = false
+	
+	if parent.isLeftSide:
+		isLeftSide = true
+	else:
+		isLeftSide = false
 
 func assign_variables(dict: Dictionary) -> void:
 	type = dict["id"] as GameManager.yarns
 	speed = dict["speed"]
-	maxHp = dict["hp"]
-	hp = maxHp
+	hp = dict["hp"]
+	damage = int(dict["damage"])
 	texture = load(dict["texture"])
 	collisionRadius = dict["collisionRadius"]
 	collisionHeight = dict["collisionHeight"]
-	print(collisionPosition)
 	collisionPosition = Vector2(dict["collisionPosition"][0],
 	 dict["collisionPosition"][1])
 
@@ -40,7 +50,6 @@ func assign_variables(dict: Dictionary) -> void:
 	else:
 		scalar = Vector2.ONE
 	
-	print(dict["children"])
 	for i in dict["children"].keys():
 		children.set(i as GameManager.yarns,
 		dict["children"][i] as int)
@@ -72,10 +81,17 @@ func create_yarn() -> void:
 
 func _physics_process(_delta: float) -> void:
 	progress_path()
+	if progress_ratio == 1.0:
+		on_path_finished()
 
 func progress_path() -> void:
 	self.progress += speed * speedRedYarn;
 
-func _on_yarn_body_entered(body: Projectile) -> void:
-	if body.is_in_group("Projectile"):
-		self.hp -= body.damage
+func on_path_finished() -> void:
+	self.call_deferred("queue_free")
+	
+	var hpBar: HpBar
+	for bar in GameManager.hpBars:
+		if (bar.isOnLeftSide and self.isLeftSide) or (!bar.isOnLeftSide and !self.isLeftSide) :
+			hpBar = bar
+	hpBar.reduce_hp(damage)

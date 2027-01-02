@@ -1,9 +1,12 @@
 [gd_scene format=3 uid="uid://cdlhka3qp78tw"]
 
-[ext_resource type="Script" uid="uid://uxicmv54iesq" path="res://scripts/ui/main.gd" id="1_tbgi4"]
+[ext_resource type="Script" uid="uid://uxicmv54iesq" path="res://scripts/main.gd" id="1_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://c6q8hqjoxncs7" path="res://scenes/ui/round_display_ui.tscn" id="3_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://bsleg76i011y" path="res://scenes/ui/border_ui.tscn" id="3_sugp2"]
 
 [node name="Main" type="Node2D" unique_id=1305029450]
 script = ExtResource("1_tbgi4")
 
 [node name="BorderUI" parent="." unique_id=534650358 instance=ExtResource("3_sugp2")]
+
+[node name="RoundDisplayUI" parent="." unique_id=1331671025 instance=ExtResource("3_jyhfs")]
