@@ -8,7 +8,7 @@ func _ready() -> void:
 	yl.load_yarns()
 	
 	var rl: roundsLoader = roundsLoader.new()
-	rl.set_main(self, $RoundDisplayUI/Control)
+	rl.set_main(self, $RoundDisplayUI/Control, $BorderUI/YarnSenderUI)
 	rl.load_rounds()
 	
 	var leftMap: Maps
@@ -47,3 +47,6 @@ func _ready() -> void:
 	GameManager.roundNr += 1
 	$RoundDisplayUI/Control.show_new_round()
 	rl.handle_round_yarns()
+	
+	var ysl: YarnSendLoader = YarnSendLoader.new()
+	ysl.load_yarn_sends(playerSide.get_node("Path2D"))

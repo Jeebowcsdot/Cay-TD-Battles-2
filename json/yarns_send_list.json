@@ -1,0 +1,81 @@
+{
+    "yarns": [
+        {
+            "id": 0,
+            "name": "Red Yarn",
+            "texture": "res://sprites/yarns/redYarn.png",
+            "cost": 20,
+            "eco": 1,
+            "amount": 8,
+            "spacing": 0.1,
+            "grouped": true,
+            "unlockRound": 1
+        },
+        {
+            "id": 1,
+            "name": "Blue Yarn",
+            "texture": "res://sprites/yarns/blueYarn.png",
+            "cost": 18,
+            "eco": 0.8,
+            "amount": 5,
+            "spacing": 0.3,
+            "grouped": false,
+            "unlockRound": 1
+        },
+        {
+            "id": 1,
+            "name": "Blue Yarn",
+            "texture": "res://sprites/yarns/blueYarn.png",
+            "cost": 24,
+            "eco": 1.1,
+            "amount": 6,
+            "spacing": 0.1,
+            "grouped": true,
+            "unlockRound": 3
+        },
+        {
+            "id": 2,
+            "name": "Green Yarn",
+            "texture": "res://sprites/yarns/greenYarn.png",
+            "cost": 18,
+            "eco": 0.9,
+            "amount": 5,
+            "spacing": 0.23,
+            "grouped": false,
+            "unlockRound": 2
+        },
+        {
+            "id": 2,
+            "name": "Green Yarn",
+            "texture": "res://sprites/yarns/greenYarn.png",
+            "cost": 35,
+            "eco": 1.4,
+            "amount": 5,
+            "spacing": 0.08,
+            "grouped": true,
+            "unlockRound": 5
+        },
+        {
+            "id": 3,
+            "name": "Yellow Yarn",
+            "texture": "res://sprites/yarns/yellowYarn.png",
+            "cost": 24,
+            "eco": 1.2,
+            "amount": 5,
+            "spacing": 0.23,
+            "grouped": false,
+            "unlockRound": 3
+        },
+        {
+            "id": 3,
+            "name": "Yellow Yarn",
+            "texture": "res://sprites/yarns/yellowYarn.png",
+            "cost": 40,
+            "eco": 1.6,
+            "amount": 4,
+            "spacing": 0.06,
+            "grouped": true,
+            "unlockRound": 7
+        }
+    ]
+}

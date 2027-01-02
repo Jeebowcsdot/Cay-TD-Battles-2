@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://bsleg76i011y"]
 
 [ext_resource type="PackedScene" uid="uid://k6b8eus7r10a" path="res://scenes/ui/hp_bar.tscn" id="1_iklly"]
+[ext_resource type="PackedScene" uid="uid://dxd5ms7nt2ulk" path="res://scenes/ui/money_stats_ui.tscn" id="2_ti1qr"]
+[ext_resource type="PackedScene" uid="uid://fy6ype30cjq" path="res://scenes/ui/yarn_sender_display_ui.tscn" id="3_3xnsx"]
 
 [node name="BorderUI" type="CanvasLayer" unique_id=534650358]
 
@@ -41,3 +43,16 @@ offset_right = 90.5
 offset_bottom = 67.399956
 scale = Vector2(0.5, 0.5)
 isOnLeftSide = true
+
+[node name="MoneyStatsUI" parent="." unique_id=1600678678 instance=ExtResource("2_ti1qr")]
+offset_left = 1920.0
+offset_top = 30.0
+offset_right = 1920.0
+offset_bottom = 30.0
+
+[node name="YarnSenderUI" parent="." unique_id=203657144 instance=ExtResource("3_3xnsx")]
+offset_left = 26.5
+offset_top = 500.0
+offset_right = 26.5
+offset_bottom = 500.0
+scale = Vector2(0.6, 0.6)

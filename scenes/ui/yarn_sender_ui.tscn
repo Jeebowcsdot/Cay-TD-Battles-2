@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://dqe1c0gwu4wcq"]
+
+[ext_resource type="Texture2D" uid="uid://cp3o8q4hbcoyo" path="res://sprites/yarns/redYarn.png" id="1_6bnop"]
+[ext_resource type="FontFile" uid="uid://dln7dhqoo6ux3" path="res://fonts/LuckiestGuy.ttf" id="2_dq06a"]
+
+[node name="YarnSenderUI" type="Control" unique_id=1260666865]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="." unique_id=934437558]
+layout_mode = 0
+offset_right = 300.0
+offset_bottom = 360.0
+
+[node name="BgRect" type="ColorRect" parent="." unique_id=174167609]
+layout_mode = 0
+offset_right = 100.0
+offset_bottom = 120.0
+scale = Vector2(3, 3)
+color = Color(1, 0.21960784, 0.09411765, 0.39215687)
+
+[node name="MgRect" type="ColorRect" parent="." unique_id=705749085]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 15.0
+offset_right = 105.0
+offset_bottom = 125.0
+scale = Vector2(3, 3)
+color = Color(0.5019608, 0.039215688, 0, 0.27450982)
+
+[node name="RightGroupedRect" type="TextureRect" parent="." unique_id=884521848]
+visible = false
+layout_mode = 0
+offset_left = 80.0
+offset_top = 30.0
+offset_right = 138.58333
+offset_bottom = 87.0
+scale = Vector2(3, 3)
+texture = ExtResource("1_6bnop")
+expand_mode = 1
+
+[node name="LeftGroupedRect" type="TextureRect" parent="." unique_id=765978515]
+visible = false
+layout_mode = 0
+offset_left = 30.0
+offset_top = 30.0
+offset_right = 89.999985
+offset_bottom = 90.0
+scale = Vector2(3, 3)
+texture = ExtResource("1_6bnop")
+expand_mode = 1
+
+[node name="SpacedRect" type="TextureRect" parent="." unique_id=292218231]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 30.0
+offset_right = 120.00006
+offset_bottom = 90.0
+scale = Vector2(3, 3)
+texture = ExtResource("1_6bnop")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=1826595267]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 215.0
+offset_right = 300.0
+offset_bottom = 248.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_dq06a")
+theme_override_font_sizes/font_size = 32
+text = "Red Yarn"
+vertical_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=457393282]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 281.0
+offset_right = 300.0
+offset_bottom = 314.0
+theme_override_colors/font_color = Color(1, 0.8666667, 0, 1)
+theme_override_colors/font_outline_color = Color(0.8, 0.42352942, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_dq06a")
+theme_override_font_sizes/font_size = 32
+text = "20"
+vertical_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=1719451616]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 314.0
+offset_right = 300.0
+offset_bottom = 347.0
+theme_override_colors/font_color = Color(0.08627451, 0.8666667, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.29411766, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_dq06a")
+theme_override_font_sizes/font_size = 32
+text = "+1"
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=1752937320]
+layout_mode = 0
+offset_left = 15.0
+offset_top = 248.0
+offset_right = 300.0
+offset_bottom = 281.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_dq06a")
+theme_override_font_sizes/font_size = 32
+text = "(Grouped)"
+vertical_alignment = 1

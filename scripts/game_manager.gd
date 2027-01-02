@@ -27,6 +27,9 @@ enum yarns {
 
 var yarnDict: Dictionary[GameManager.yarns, Yarn]
 
+var yarnSenderDict: Dictionary[int, YarnSender]
+	## Dictionary{Round, YarnSender}
+
 #endregion
 
 #region Rounds

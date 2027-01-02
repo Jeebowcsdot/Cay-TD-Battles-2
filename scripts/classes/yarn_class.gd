@@ -19,8 +19,9 @@ var children: Dictionary[GameManager.yarns, int]
 
 var variablesSet: bool = false
 
+var d: Dictionary
+
 ## HP Reduction
-#var hpBar: HpBar
 var isLeftSide: bool = false
 @onready var parent: MapPath = self.get_parent()
 
@@ -36,7 +37,7 @@ func assign_variables(dict: Dictionary) -> void:
 	type = dict["id"] as GameManager.yarns
 	speed = dict["speed"]
 	hp = dict["hp"]
-	damage = dict["damage"]
+	damage = int(dict["damage"])
 	texture = load(dict["texture"])
 	collisionRadius = dict["collisionRadius"]
 	collisionHeight = dict["collisionHeight"]

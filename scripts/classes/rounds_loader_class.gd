@@ -9,6 +9,7 @@ const JSON_PATH: String = "res://json/round_list.json"
 
 var main: Node2D
 var roundDisplay: RoundDisplay
+var ysd: yarnSenderDisplay
 
 ## round handler
 var path: Array[Path2D]
@@ -72,11 +73,13 @@ func on_end_of_round_timeout(t: Timer) -> void:
 	t.queue_free()
 	GameManager.roundNr += 1
 	roundDisplay.show_new_round()
+	ysd.update_display()
 	handle_round_yarns()
 
-func set_main(n: Node2D, rd: RoundDisplay) -> void:
+func set_main(n: Node2D, rd: RoundDisplay, dis: yarnSenderDisplay) -> void:
 	main = n
 	roundDisplay = rd
+	ysd = dis
 
 func load_rounds() -> void:
 	if !FileAccess.file_exists(JSON_PATH):

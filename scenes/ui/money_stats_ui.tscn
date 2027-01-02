@@ -22,14 +22,14 @@ theme_override_colors/font_outline_color = Color(0, 0.6862745, 0.078431375, 1)
 theme_override_constants/outline_size = 25
 theme_override_fonts/font = ExtResource("1_dt5nf")
 theme_override_font_sizes/font_size = 100
-text = "2500"
+text = "250"
 
 [node name="EcoTextLabel" type="Label" parent="." unique_id=753870544]
 layout_mode = 0
-offset_left = 238.0
-offset_top = 42.0
-offset_right = 483.0
-offset_bottom = 88.0
+offset_left = 182.0
+offset_top = 52.0
+offset_right = 486.0
+offset_bottom = 98.0
 theme_override_colors/font_color = Color(0, 1, 0, 1)
 theme_override_colors/font_outline_color = Color(0, 0.6862745, 0.078431375, 1)
 theme_override_constants/outline_size = 12
@@ -37,12 +37,12 @@ theme_override_fonts/font = ExtResource("1_dt5nf")
 theme_override_font_sizes/font_size = 45
 text = "per 6 seconds"
 
-[node name="Label" type="Label" parent="." unique_id=529773719]
+[node name="MoneyCountLabel" type="Label" parent="." unique_id=529773719]
 layout_mode = 0
 offset_left = -358.0
 offset_right = -25.0
 offset_bottom = 101.0
-theme_override_colors/font_color = Color(1, 0.9411765, 0, 1)
+theme_override_colors/font_color = Color(1, 1, 0, 1)
 theme_override_colors/font_outline_color = Color(0.9098039, 0.62352943, 0, 1)
 theme_override_constants/outline_size = 25
 theme_override_fonts/font = ExtResource("1_dt5nf")
